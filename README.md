@@ -1,5 +1,9 @@
 # TalentMatch AI — Resume & Job Description Suitability Engine
 
+## Quick Start (Windows)
+
+Double-click `start_project.bat`. It creates a virtual environment if needed, installs dependencies, and starts the Streamlit application in your browser.
+
 An end-to-end, interpretable Machine Learning pipeline and Streamlit web application built for the **CampusPe AI/ML Internship Assignment** to evaluate candidate suitability (`Suitable`, `Partially Suitable`, `Unsuitable`) against job descriptions without relying on paid APIs.
 
 ---
