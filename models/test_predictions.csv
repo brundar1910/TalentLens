@@ -1,0 +1,2985 @@
+resume_text,job_description,job_category,label,y_true,y_pred
+"Seasoned Frontend Developer delivering production systems using TypeScript, React, CSS. Proficient in TypeScript, React, CSS, Tailwind CSS, Figma, Webpack. Work History: Software Engineer (2021 - 2026) Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, React, CSS, Tailwind CSS
+Preferred Skills: Git, Webpack
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Kubernetes, Jenkins.
+Skills: Kubernetes, Jenkins, Grafana, Git
+Experience: 0 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, Linux, AWS, Kubernetes
+Preferred Skills: Bash, Python
+Minimum Experience: 1 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Scikit-learn, Deep Learning.
+Skills: Scikit-learn, Deep Learning, Git, AWS
+Experience: 0 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, NLP, Deep Learning, Scikit-learn
+Preferred Skills: Git, MLflow
+Minimum Experience: 1 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using TypeScript, CSS, JavaScript.
+Skills: TypeScript, CSS, JavaScript, React, Next.js, Git
+Experience: 3 years of professional experience.
+Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, CSS, JavaScript, React
+Preferred Skills: REST APIs, Git
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Scikit-learn, Machine Learning, NLP.
+Skills: Scikit-learn, Machine Learning, NLP, PyTorch
+Experience: 0 years of professional experience.
+Education: B.E. in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: CSS, React, TypeScript, Redux
+Preferred Skills: Jest, Next.js
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in Tailwind CSS, JavaScript.
+Skills: Tailwind CSS, JavaScript, Next.js, Jest
+Experience: 4 years of professional experience.","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, Tailwind CSS, Redux, HTML
+Preferred Skills: Jest, Webpack
+Minimum Experience: 4 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using SQL, Statistics, Python.
+Skills: SQL, Statistics, Python, Tableau, ETL, A/B Testing
+Experience: 4 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: SQL, Statistics, Python, Tableau
+Preferred Skills: BigQuery, A/B Testing
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using HTML, Tailwind CSS, CSS.
+Skills: HTML, Tailwind CSS, CSS, JavaScript, Figma, REST APIs
+Experience: 7 years of professional experience.
+Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: HTML, Tailwind CSS, CSS, JavaScript
+Preferred Skills: Next.js, Figma
+Minimum Experience: 5 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Python, Node.js, SQL.
+Skills: Python, Node.js, SQL, Java, Redis, Kubernetes
+Experience: 3 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: Python, Node.js, SQL, Java
+Preferred Skills: AWS, Git
+Minimum Experience: 2 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Deep Learning, PyTorch.
+Skills: Deep Learning, PyTorch, FastAPI, MLflow
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, PyTorch, Deep Learning, NLP
+Preferred Skills: FastAPI, AWS
+Minimum Experience: 5 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Scikit-learn, Machine Learning, NLP.
+Skills: Scikit-learn, ML, NLP, Python, MLflow, Docker
+Experience: 3 years of professional experience.
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, Machine Learning, NLP, Python
+Preferred Skills: Docker, FastAPI
+Minimum Experience: 2 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in Terraform, Docker, CI/CD.
+Skills: Terraform, Docker, CI/CD, Linux, PostgreSQL, Python
+Experience: 0 years of professional experience.
+Education: B.Sc. in IT","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, Python, REST APIs, Microservices
+Preferred Skills: Redis, Git
+Minimum Experience: 5 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Seasoned Data Analyst delivering production systems using Excel, Power BI, Tableau. Proficient in Excel, Power BI, Tableau, Statistics, A/B Testing, BigQuery. Work History: Software Engineer (2022 - 2026) Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Excel, Power BI, Tableau, Statistics
+Preferred Skills: NumPy, A/B Testing
+Minimum Experience: 3 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Backend Developer exploring new opportunities, background in Java, SQL, Microservices.
+Skills: Java, SQL, Microservices, Python
+Work History: Software Engineer (2024 - 2026)
+Education: B.E. in Software Engineering","Job Title: Frontend Developer
+Mandatory Skills: Redux, CSS, JavaScript, HTML
+Preferred Skills: Webpack, Next.js
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Data Analyst delivering production systems using Python, SQL, Data Visualization.
+Skills: Python, SQL, Data Visualization, Tableau, ETL, BigQuery
+Experience: 5 years of professional experience.
+Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: Python, SQL, Data Visualization, Tableau
+Preferred Skills: R, BigQuery
+Minimum Experience: 2 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Python, Node.js, REST APIs.
+Skills: Python, Node.js, REST APIs, Microservices, CI/CD, Redis
+Experience: 5 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: Python, Node.js, REST APIs, Microservices
+Preferred Skills: Kubernetes, Redis
+Minimum Experience: 4 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Frontend Developer exploring new opportunities, background in TypeScript, HTML, JavaScript.
+Skills: TypeScript, HTML, JavaScript, Redux, Statistics, Tableau
+Work History: Software Engineer (2024 - 2026)
+Education: BCA","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Statistics, Excel, Tableau
+Preferred Skills: ETL, Pandas
+Minimum Experience: 2 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Developer transitioning into Backend Developer with hands-on work in Python, PostgreSQL. Proficient in Python, PostgreSQL, Kubernetes, Redis. Experience: 3 years of professional experience.","Job Title: Backend Developer
+Mandatory Skills: REST APIs, PostgreSQL, SQL, Python
+Preferred Skills: Docker, Kubernetes
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Backend Developer exploring new opportunities, background in SQL, Microservices, REST APIs.
+Skills: SQL, Microservices, REST APIs, PostgreSQL
+Work History: Software Engineer (2024 - 2026)
+Education: MCA","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Scikit-learn, PyTorch, NLP
+Preferred Skills: Docker, FastAPI
+Minimum Experience: 5 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Deep Learning, TensorFlow, NLP.
+Skills: Deep Learning, TensorFlow, NLP, Machine Learning
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Python, Tableau, Excel
+Preferred Skills: R, ETL
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Jenkins, AWS.
+Skills: Jenkins, AWS, Bash, Grafana
+Experience: 2 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, AWS, Kubernetes, Docker
+Preferred Skills: Prometheus, Git
+Minimum Experience: 3 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"DevOps Engineer exploring new opportunities, background in Docker, Kubernetes, CI/CD. Proficient in Docker, Kubernetes, CI/CD, Terraform. Experience: 1 years of professional experience. Education: B.Sc. in IT","Job Title: Data Analyst
+Mandatory Skills: SQL, Python, Statistics, Data Visualization
+Preferred Skills: BigQuery, ETL
+Minimum Experience: 3 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Kubernetes, AWS, Jenkins.
+Skills: Kubernetes, AWS, Jenkins, Terraform, Python, Grafana
+Experience: 4 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, AWS, Jenkins, Terraform
+Preferred Skills: Python, Ansible
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using TensorFlow, PyTorch, Python.
+Skills: TensorFlow, PyTorch, Python, NLP, SQL, Git
+Work History: Software Engineer (2022 - 2026)
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, PyTorch, Python, NLP
+Preferred Skills: SQL, MLflow
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Data Visualization, Statistics, Python.
+Skills: Data Visualization, Statistics, Python, SQL, BigQuery, ETL
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Statistics, Python, SQL
+Preferred Skills: Pandas, BigQuery
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Frontend Developer exploring new opportunities, background in React, Redux, Tailwind CSS. Proficient in React, Redux, Tailwind CSS, HTML. Experience: 1 years of professional experience. Education: B.E. in Computer Engineering","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, SQL, Microservices, Java
+Preferred Skills: Kubernetes, CI/CD
+Minimum Experience: 5 years
+Required Qualification: MCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in Tailwind CSS, TypeScript.
+Skills: Tailwind CSS, TypeScript, Next.js, Git
+Experience: 0 years of professional experience.
+Education: B.Tech in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, Tailwind CSS, React, HTML
+Preferred Skills: Next.js, Git
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Frontend Developer exploring new opportunities, background in React, Tailwind CSS, TypeScript.
+Skills: React, Tailwind CSS, TypeScript, JavaScript
+Work History: Software Engineer (2025 - 2026)
+Education: B.E. in Computer Engineering","Job Title: Backend Developer
+Mandatory Skills: SQL, REST APIs, Node.js, Microservices
+Preferred Skills: CI/CD, Redis
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Seasoned Frontend Developer delivering production systems using CSS, Redux, JavaScript. Proficient in CSS, Redux, JavaScript, React, Webpack, Figma. Experience: 3 years of professional experience. Education: B.Tech in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: CSS, Redux, JavaScript, React
+Preferred Skills: Git, Webpack
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Terraform, Kubernetes.
+Skills: Terraform, Kubernetes, Bash, Grafana
+Experience: 3 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, Kubernetes, Docker, Terraform
+Preferred Skills: Bash, Prometheus
+Minimum Experience: 4 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Data Analyst exploring new opportunities, background in Excel, Python, Tableau.
+Skills: Excel, Python, Tableau, Power BI
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: REST APIs, Microservices, SQL, Java
+Preferred Skills: CI/CD, Git
+Minimum Experience: 5 years
+Required Qualification: MCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in SQL, Statistics.
+Skills: SQL, Statistics, ETL, R
+Work History: Software Engineer (2024 - 2026)
+Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Statistics, Power BI, SQL
+Preferred Skills: A/B Testing, R
+Minimum Experience: 3 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Backend Developer exploring new opportunities, background in SQL, PostgreSQL, Python.
+Skills: SQL, Postgres, Python, Microservices, Data Visualization, Tableau
+Experience: 2 years of professional experience.
+Education: MCA","Job Title: Data Analyst
+Mandatory Skills: Tableau, Statistics, Excel, Data Visualization
+Preferred Skills: NumPy, R
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Backend Developer delivering production systems using Python, PostgreSQL, Java.
+Skills: Python, PostgreSQL, Java, Node.js, Git, CI/CD
+Experience: 4 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Python, PostgreSQL, Java, Node.js
+Preferred Skills: Redis, Git
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Microservices, Node.js.
+Skills: Microservices, Node.js, Kubernetes, Git
+Experience: 5 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Microservices, REST APIs, Node.js, Java
+Preferred Skills: AWS, Git
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in AWS, CI/CD.
+Skills: AWS, CI/CD, Ansible, Grafana
+Work History: Software Engineer (2023 - 2026)
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: AWS, Docker, CI/CD, Terraform
+Preferred Skills: Bash, Prometheus
+Minimum Experience: 3 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Backend Developer exploring new opportunities, background in Java, Python, SQL.
+Skills: Java, Python, SQL, REST APIs
+Experience: 2 years of professional experience.
+Education: High School Diploma","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, HTML, Tailwind CSS, React
+Preferred Skills: Jest, Git
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Backend Developer delivering production systems using Node.js, Python, REST APIs.
+Skills: Node.js, Python, REST APIs, SQL, Kubernetes, Git
+Work History: Software Engineer (2022 - 2026)
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Node.js, Python, REST APIs, SQL
+Preferred Skills: Kubernetes, CI/CD
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in AWS, CI/CD.
+Skills: AWS, CI/CD, Ansible, Git
+Experience: 1 years of professional experience.","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, Kubernetes, AWS, Linux
+Preferred Skills: Prometheus, Grafana
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Backend Developer delivering production systems using PostgreSQL, Microservices, Java.
+Skills: PostgreSQL, Microservices, Java, Python, K8s, AWS
+Work History: Software Engineer (2022 - 2026)
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, Microservices, Java, Python
+Preferred Skills: Docker, AWS
+Minimum Experience: 1 years
+Required Qualification: BCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using CSS, TypeScript, Redux.
+Skills: CSS, TypeScript, Redux, JS, Webpack, Next.js
+Experience: 6 years of professional experience.
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: CSS, TypeScript, Redux, JavaScript
+Preferred Skills: Git, REST APIs
+Minimum Experience: 3 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"DevOps Engineer exploring new opportunities, background in Terraform, AWS, Kubernetes. Proficient in Terraform, AWS, Kubernetes, Docker, PostgreSQL, Microservices. Work History: Software Engineer (2024 - 2026) Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Microservices, Node.js, Python, PostgreSQL
+Preferred Skills: CI/CD, Git
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Backend Developer delivering production systems using SQL, Microservices, PostgreSQL.
+Skills: SQL, Microservices, Postgres, Java, AWS, Redis
+Work History: Software Engineer (2021 - 2026)
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: SQL, Microservices, PostgreSQL, Java
+Preferred Skills: AWS, Docker
+Minimum Experience: 2 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Terraform, Kubernetes, Docker.
+Skills: Terraform, Kubernetes, Docker, CI/CD, Ansible, Bash
+Experience: 6 years of professional experience.
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Kubernetes, Docker, CI/CD
+Preferred Skills: Ansible, Prometheus
+Minimum Experience: 4 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Frontend Developer exploring new opportunities, background in CSS, Redux, React.
+Skills: CSS, Redux, React, TypeScript
+Work History: Software Engineer (2025 - 2026)
+Education: High School Diploma","Job Title: Data Analyst
+Mandatory Skills: Excel, Data Visualization, Python, Tableau
+Preferred Skills: Pandas, NumPy
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Excel, Data Visualization.
+Skills: Excel, Data Visualization, Pandas, BigQuery
+Experience: 3 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Statistics, Data Visualization, Excel, Power BI
+Preferred Skills: BigQuery, A/B Testing
+Minimum Experience: 3 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Backend Developer exploring new opportunities, background in Java, REST APIs, SQL.
+Skills: Java, REST APIs, SQL, Node.js
+Experience: 0 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, Terraform, Linux, Docker
+Preferred Skills: Grafana, Python
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Frontend Developer exploring new opportunities, background in CSS, JavaScript, React. Proficient in CSS, JavaScript, React, Redux, Java, Postgres. Experience: 0 years of professional experience. Education: B.Sc. in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Java, SQL, PostgreSQL, Node.js
+Preferred Skills: Kubernetes, CI/CD
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in PyTorch, NLP.
+Skills: PyTorch, NLP, AWS, Docker
+Experience: 5 years of professional experience.","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, NLP, Machine Learning, TensorFlow
+Preferred Skills: AWS, Docker
+Minimum Experience: 5 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using Redux, JavaScript, CSS.
+Skills: Redux, JS, CSS, TypeScript, Jest, Git
+Experience: 3 years of professional experience.
+Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: Redux, JavaScript, CSS, TypeScript
+Preferred Skills: Next.js, REST APIs
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Python, PostgreSQL.
+Skills: Python, PostgreSQL, Redis, CI/CD
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, Microservices, Python, REST APIs
+Preferred Skills: CI/CD, Git
+Minimum Experience: 2 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Developer transitioning into Frontend Developer with hands-on work in Tailwind CSS, HTML. Proficient in Tailwind CSS, HTML, REST APIs, Webpack. Work History: Software Engineer (2023 - 2026) Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: Tailwind CSS, CSS, HTML, Redux
+Preferred Skills: Git, Next.js
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Excel, Data Visualization, Tableau.
+Skills: Excel, Data Visualization, Tableau, Power BI, R, NumPy
+Experience: 8 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Excel, Data Visualization, Tableau, Power BI
+Preferred Skills: NumPy, ETL
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Seasoned DevOps Engineer delivering production systems using Docker, AWS, Jenkins. Proficient in Docker, AWS, Jenkins, Terraform, Prometheus, Ansible. Experience: 4 years of professional experience. Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Docker, AWS, Jenkins, Terraform
+Preferred Skills: Prometheus, Grafana
+Minimum Experience: 3 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using SQL, Python, Java.
+Skills: SQL, Python, Java, PostgreSQL, Docker, CI/CD
+Work History: Software Engineer (2019 - 2026)
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: SQL, Python, Java, PostgreSQL
+Preferred Skills: AWS, Git
+Minimum Experience: 5 years
+Required Qualification: MCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Backend Developer exploring new opportunities, background in Node.js, SQL, Java. Proficient in Node.js, SQL, Java, REST APIs. Experience: 0 years of professional experience. Education: High School Diploma","Job Title: Data Analyst
+Mandatory Skills: SQL, Tableau, Python, Power BI
+Preferred Skills: Pandas, R
+Minimum Experience: 3 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Data Analyst delivering production systems using Excel, Statistics, Tableau.
+Skills: Excel, Statistics, Tableau, Python, NumPy, A/B Testing
+Experience: 3 years of professional experience.
+Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: Excel, Statistics, Tableau, Python
+Preferred Skills: BigQuery, A/B Testing
+Minimum Experience: 2 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Linux, Jenkins, Kubernetes.
+Skills: Linux, Jenkins, K8s, Docker, Grafana, Prometheus
+Experience: 6 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Jenkins, Kubernetes, Docker
+Preferred Skills: Prometheus, Python
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using React, JavaScript, Tailwind CSS.
+Skills: React, JS, Tailwind CSS, Redux, Figma, Webpack
+Experience: 5 years of professional experience.
+Education: B.Sc. in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: React, JavaScript, Tailwind CSS, Redux
+Preferred Skills: REST APIs, Next.js
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Seasoned DevOps Engineer delivering production systems using CI/CD, Linux, Kubernetes. Proficient in CI/CD, Linux, Kubernetes, Terraform, Git, Prometheus. Work History: Software Engineer (2022 - 2026) Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, Linux, Kubernetes, Terraform
+Preferred Skills: Python, Git
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Backend Developer exploring new opportunities, background in Microservices, REST APIs, Java.
+Skills: Microservices, REST APIs, Java, PostgreSQL
+Experience: 2 years of professional experience.
+Education: High School Diploma","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Deep Learning, PyTorch, Python
+Preferred Skills: AWS, FastAPI
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Machine Learning, TensorFlow, Scikit-learn.
+Skills: Machine Learning, TensorFlow, Scikit-learn, PyTorch
+Work History: Software Engineer (2024 - 2026)
+Education: High School Diploma","Job Title: Frontend Developer
+Mandatory Skills: HTML, CSS, Tailwind CSS, TypeScript
+Preferred Skills: Next.js, Jest
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Data Analyst delivering production systems using SQL, Statistics, Excel.
+Skills: SQL, Statistics, Excel, Data Visualization, ETL, NumPy
+Work History: Software Engineer (2020 - 2026)
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: SQL, Statistics, Excel, Data Visualization
+Preferred Skills: ETL, NumPy
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Seasoned Data Analyst delivering production systems using Python, SQL, Statistics. Proficient in Python, SQL, Statistics, Excel, ETL, BigQuery. Experience: 4 years of professional experience. Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Python, SQL, Statistics, Excel
+Preferred Skills: A/B Testing, ETL
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Python, Data Visualization.
+Skills: Python, Data Visualization, NumPy, R
+Work History: Software Engineer (2023 - 2026)
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Power BI, Excel, Python
+Preferred Skills: A/B Testing, NumPy
+Minimum Experience: 3 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Seasoned DevOps Engineer delivering production systems using Jenkins, Linux, Docker. Proficient in Jenkins, Linux, Docker, Terraform, Git, Prometheus. Experience: 5 years of professional experience. Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, Linux, Docker, Terraform
+Preferred Skills: Ansible, Bash
+Minimum Experience: 5 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using REST APIs, Microservices, Java.
+Skills: REST APIs, Microservices, Java, SQL, Kubernetes, Docker
+Experience: 4 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: REST APIs, Microservices, Java, SQL
+Preferred Skills: Kubernetes, CI/CD
+Minimum Experience: 3 years
+Required Qualification: MCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in NLP, TensorFlow.
+Skills: NLP, TensorFlow, Docker, SQL
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, NLP, Scikit-learn, TensorFlow
+Preferred Skills: MLflow, Docker
+Minimum Experience: 3 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in TensorFlow, Machine Learning.
+Skills: TensorFlow, Machine Learning, SQL, Docker
+Work History: Software Engineer (2023 - 2026)
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Scikit-learn, TensorFlow, Machine Learning
+Preferred Skills: AWS, Docker
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Machine Learning, Python.
+Skills: Machine Learning, Python, Git, MLflow
+Experience: 5 years of professional experience.","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, PyTorch, Python, NLP
+Preferred Skills: MLflow, AWS
+Minimum Experience: 5 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Java, SQL, REST APIs.
+Skills: Java, SQL, REST APIs, Microservices, CI/CD, AWS
+Work History: Software Engineer (2025 - 2026)
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: Java, SQL, REST APIs, Microservices
+Preferred Skills: Docker, Kubernetes
+Minimum Experience: 1 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Frontend Developer exploring new opportunities, background in JavaScript, TypeScript, HTML.
+Skills: JavaScript, TS, HTML, CSS
+Work History: Software Engineer (2025 - 2026)
+Education: B.Tech in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, NLP, Python, Scikit-learn
+Preferred Skills: AWS, MLflow
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Frontend Developer exploring new opportunities, background in TypeScript, HTML, JavaScript.
+Skills: TypeScript, HTML, JavaScript, React
+Experience: 0 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Java, Node.js, Microservices, REST APIs
+Preferred Skills: Kubernetes, AWS
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Data Analyst delivering production systems using Data Visualization, Power BI, Tableau.
+Skills: Data Visualization, Power BI, Tableau, Statistics, Pandas, BigQuery
+Experience: 3 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Power BI, Tableau, Statistics
+Preferred Skills: R, NumPy
+Minimum Experience: 2 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Jenkins, Linux.
+Skills: Jenkins, Linux, Prometheus, Python
+Experience: 0 years of professional experience.
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Jenkins, AWS, Docker
+Preferred Skills: Prometheus, Git
+Minimum Experience: 1 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Microservices, Java, PostgreSQL.
+Skills: Microservices, Java, PostgreSQL, SQL, CI/CD, AWS
+Work History: Software Engineer (2022 - 2026)
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: Microservices, Java, PostgreSQL, SQL
+Preferred Skills: CI/CD, Kubernetes
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Backend Developer exploring new opportunities, background in Microservices, SQL, Node.js. Proficient in Microservices, SQL, Node.js, PostgreSQL. Experience: 2 years of professional experience. Education: High School Diploma","Job Title: Frontend Developer
+Mandatory Skills: Tailwind CSS, CSS, Redux, JavaScript
+Preferred Skills: Jest, Figma
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Linux, CI/CD.
+Skills: Linux, CI/CD, Git, Bash
+Experience: 3 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Linux, AWS, CI/CD, Terraform
+Preferred Skills: Bash, Prometheus
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in REST APIs, Node.js.
+Skills: REST APIs, Node.js, Git, AWS
+Experience: 1 years of professional experience.","Job Title: Backend Developer
+Mandatory Skills: Node.js, REST APIs, SQL, PostgreSQL
+Preferred Skills: Docker, Git
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Backend Developer exploring new opportunities, background in Python, Java, REST APIs. Proficient in Python, Java, REST APIs, Microservices, Kubernetes, Linux. Experience: 0 years of professional experience. Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Kubernetes, AWS, Linux
+Preferred Skills: Python, Bash
+Minimum Experience: 3 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"DevOps Engineer exploring new opportunities, background in AWS, CI/CD, Terraform. Proficient in AWS, CI/CD, Terraform, Kubernetes. Experience: 0 years of professional experience. Education: MCA","Job Title: Frontend Developer
+Mandatory Skills: Tailwind CSS, HTML, JavaScript, TypeScript
+Preferred Skills: Next.js, Git
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in Tailwind CSS, HTML.
+Skills: Tailwind CSS, HTML, Next.js, Git
+Work History: Software Engineer (2024 - 2026)
+Education: B.Tech in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, HTML, React, Tailwind CSS
+Preferred Skills: Git, Next.js
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in NLP, Machine Learning, Deep Learning.
+Skills: NLP, Machine Learning, DL, PyTorch
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: REST APIs, SQL, Microservices, Python
+Preferred Skills: Redis, CI/CD
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Backend Developer delivering production systems using Java, PostgreSQL, REST APIs.
+Skills: Java, PostgreSQL, REST APIs, Python, Git, Kubernetes
+Experience: 4 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Java, PostgreSQL, REST APIs, Python
+Preferred Skills: Kubernetes, CI/CD
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in Tailwind CSS, HTML.
+Skills: Tailwind CSS, HTML, Figma, REST APIs
+Experience: 3 years of professional experience.","Job Title: Frontend Developer
+Mandatory Skills: HTML, Tailwind CSS, TypeScript, React
+Preferred Skills: Next.js, Webpack
+Minimum Experience: 3 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using TensorFlow, Scikit-learn, Machine Learning.
+Skills: TensorFlow, Scikit-learn, Machine Learning, Deep Learning, SQL, Docker
+Work History: Software Engineer (2024 - 2026)
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Scikit-learn, Machine Learning, Deep Learning
+Preferred Skills: Docker, AWS
+Minimum Experience: 2 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Seasoned Data Analyst delivering production systems using Power BI, SQL, Data Visualization. Proficient in Power BI, SQL, Data Visualization, Statistics, A/B Testing, NumPy. Experience: 3 years of professional experience. Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: Power BI, SQL, Data Visualization, Statistics
+Preferred Skills: A/B Testing, ETL
+Minimum Experience: 2 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned Data Analyst delivering production systems using SQL, Power BI, Excel.
+Skills: SQL, Power BI, Excel, Statistics, A/B Testing, Pandas
+Experience: 6 years of professional experience.
+Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: SQL, Power BI, Excel, Statistics
+Preferred Skills: NumPy, A/B Testing
+Minimum Experience: 5 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in SQL, REST APIs.
+Skills: SQL, REST APIs, Redis, K8s
+Work History: Software Engineer (2024 - 2026)","Job Title: Backend Developer
+Mandatory Skills: REST APIs, Node.js, Python, SQL
+Preferred Skills: CI/CD, AWS
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in PostgreSQL, SQL.
+Skills: PostgreSQL, SQL, CI/CD, Redis
+Experience: 3 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: SQL, REST APIs, PostgreSQL, Python
+Preferred Skills: Redis, CI/CD
+Minimum Experience: 4 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Seasoned Data Analyst delivering production systems using Power BI, Excel, Python. Proficient in Power BI, Excel, Python, Statistics, ETL, Pandas. Experience: 4 years of professional experience. Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Power BI, Excel, Python, Statistics
+Preferred Skills: Pandas, ETL
+Minimum Experience: 2 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using JavaScript, HTML, TypeScript.
+Skills: JS, HTML, TypeScript, React, Next.js, Webpack
+Work History: Software Engineer (2022 - 2026)
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, HTML, TypeScript, React
+Preferred Skills: Next.js, REST APIs
+Minimum Experience: 3 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in JavaScript, HTML.
+Skills: JavaScript, HTML, Figma, REST APIs
+Experience: 1 years of professional experience.
+Education: B.Sc. in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: CSS, React, JavaScript, HTML
+Preferred Skills: Jest, Git
+Minimum Experience: 2 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Frontend Developer exploring new opportunities, background in Tailwind CSS, TypeScript, HTML. Proficient in Tailwind CSS, TypeScript, HTML, JavaScript, Java, PostgreSQL. Experience: 0 years of professional experience. Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: Java, Python, PostgreSQL, SQL
+Preferred Skills: Kubernetes, CI/CD
+Minimum Experience: 1 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in Statistics, Tableau, Data Visualization.
+Skills: Statistics, Tableau, Data Visualization, Power BI, Microservices, Java
+Experience: 1 years of professional experience.
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: Java, PostgreSQL, Microservices, Python
+Preferred Skills: Kubernetes, AWS
+Minimum Experience: 4 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Data Analyst delivering production systems using Statistics, SQL, Data Visualization.
+Skills: Statistics, SQL, Data Visualization, Power BI, BigQuery, R
+Work History: Software Engineer (2024 - 2026)
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Statistics, SQL, Data Visualization, Power BI
+Preferred Skills: NumPy, Pandas
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in SQL, REST APIs.
+Skills: SQL, REST APIs, Kubernetes, Docker
+Experience: 4 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: SQL, Java, REST APIs, Microservices
+Preferred Skills: CI/CD, Redis
+Minimum Experience: 4 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Developer transitioning into Data Analyst with hands-on work in Statistics, SQL. Proficient in Statistics, SQL, Pandas, R. Work History: Software Engineer (2024 - 2026) Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Statistics, Python, Data Visualization, SQL
+Preferred Skills: R, ETL
+Minimum Experience: 2 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Data Analyst exploring new opportunities, background in Power BI, Data Visualization, Tableau.
+Skills: Power BI, Data Visualization, Tableau, SQL
+Experience: 2 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Jenkins, Linux, AWS
+Preferred Skills: Grafana, Prometheus
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Seasoned AI/ML Engineer delivering production systems using Deep Learning, Python, Scikit-learn. Proficient in DL, Python, Scikit-learn, PyTorch, FastAPI, SQL. Experience: 3 years of professional experience. Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, Python, Scikit-learn, PyTorch
+Preferred Skills: Git, AWS
+Minimum Experience: 1 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Python, PyTorch.
+Skills: Python, PyTorch, SQL, Git
+Experience: 3 years of professional experience.","Job Title: AI/ML Engineer
+Mandatory Skills: Python, PyTorch, NLP, Machine Learning
+Preferred Skills: Git, SQL
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in CI/CD, Linux, Terraform.
+Skills: CI/CD, Linux, Terraform, Docker
+Experience: 0 years of professional experience.
+Education: MCA","Job Title: Data Analyst
+Mandatory Skills: Tableau, Excel, Statistics, Data Visualization
+Preferred Skills: R, A/B Testing
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in AWS, Terraform.
+Skills: AWS, Terraform, Ansible, Grafana
+Work History: Software Engineer (2024 - 2026)
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Terraform, AWS, CI/CD
+Preferred Skills: Bash, Git
+Minimum Experience: 2 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Terraform, Jenkins, Docker.
+Skills: Terraform, Jenkins, Docker, CI/CD, Prometheus, Python
+Experience: 1 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Jenkins, Docker, CI/CD
+Preferred Skills: Grafana, Python
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in AWS, Jenkins, Docker.
+Skills: AWS, Jenkins, Docker, Kubernetes
+Experience: 1 years of professional experience.
+Education: High School Diploma","Job Title: Data Analyst
+Mandatory Skills: SQL, Power BI, Statistics, Python
+Preferred Skills: ETL, R
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Docker, AWS.
+Skills: Docker, AWS, Git, Python
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, AWS, Linux, Docker
+Preferred Skills: Prometheus, Python
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in TensorFlow, Deep Learning.
+Skills: TensorFlow, Deep Learning, Docker, MLflow
+Experience: 0 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Python, NLP, Deep Learning
+Preferred Skills: MLflow, Git
+Minimum Experience: 1 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Kubernetes, CI/CD.
+Skills: Kubernetes, CI/CD, Ansible, Git
+Experience: 2 years of professional experience.","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Jenkins, CI/CD, Terraform
+Preferred Skills: Bash, Grafana
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Linux, Docker, Jenkins.
+Skills: Linux, Docker, Jenkins, Kubernetes, Bash, Prometheus
+Work History: Software Engineer (2022 - 2026)
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Docker, Jenkins, Kubernetes
+Preferred Skills: Python, Bash
+Minimum Experience: 4 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using PyTorch, TensorFlow, Scikit-learn.
+Skills: PyTorch, TensorFlow, Scikit-learn, Machine Learning, Docker, SQL
+Work History: Software Engineer (2020 - 2026)
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, TensorFlow, Scikit-learn, Machine Learning
+Preferred Skills: FastAPI, Git
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Jenkins, Docker.
+Skills: Jenkins, Docker, Python, Bash
+Experience: 4 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Docker, Kubernetes, Jenkins
+Preferred Skills: Prometheus, Grafana
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Docker, Jenkins, Kubernetes.
+Skills: Docker, Jenkins, K8s, Linux, Bash, Git
+Work History: Software Engineer (2020 - 2026)
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Jenkins, Kubernetes, Linux
+Preferred Skills: Bash, Git
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Data Visualization, Python.
+Skills: Data Visualization, Python, A/B Testing, BigQuery
+Experience: 1 years of professional experience.
+Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: Statistics, Excel, Python, Data Visualization
+Preferred Skills: BigQuery, R
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using NLP, Machine Learning, PyTorch.
+Skills: NLP, ML, PyTorch, Python, Git, AWS
+Experience: 5 years of professional experience.
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Machine Learning, PyTorch, Python
+Preferred Skills: FastAPI, AWS
+Minimum Experience: 3 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in PostgreSQL, SQL.
+Skills: PostgreSQL, SQL, CI/CD, Docker
+Experience: 2 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: SQL, REST APIs, PostgreSQL, Python
+Preferred Skills: Redis, AWS
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Frontend Developer exploring new opportunities, background in React, TypeScript, Tailwind CSS.
+Skills: React, TypeScript, Tailwind CSS, Redux
+Experience: 2 years of professional experience.
+Education: B.Sc. in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, AWS, Terraform, Docker
+Preferred Skills: Git, Ansible
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Linux, CI/CD.
+Skills: Linux, CI/CD, Git, Bash
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Terraform, Linux, CI/CD
+Preferred Skills: Prometheus, Python
+Minimum Experience: 2 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Docker, Terraform, Linux.
+Skills: Docker, Terraform, Linux, Jenkins, Ansible, Git
+Experience: 6 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Terraform, Linux, Jenkins
+Preferred Skills: Git, Python
+Minimum Experience: 3 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Python, SQL.
+Skills: Python, SQL, R, ETL
+Experience: 3 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Statistics, Excel, SQL, Python
+Preferred Skills: ETL, NumPy
+Minimum Experience: 4 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using CSS, Tailwind CSS, React.
+Skills: CSS, Tailwind CSS, React, TypeScript, Jest, Figma
+Work History: Software Engineer (2022 - 2026)
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: CSS, Tailwind CSS, React, TypeScript
+Preferred Skills: Jest, Next.js
+Minimum Experience: 1 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Terraform, CI/CD.
+Skills: Terraform, CI/CD, Git, Ansible
+Work History: Software Engineer (2025 - 2026)
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Terraform, Linux, CI/CD
+Preferred Skills: Bash, Grafana
+Minimum Experience: 1 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Excel, Tableau, SQL.
+Skills: Excel, Tableau, SQL, Data Visualization, Pandas, R
+Work History: Software Engineer (2023 - 2026)
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Excel, Tableau, SQL, Data Visualization
+Preferred Skills: R, ETL
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in CI/CD, Terraform, Kubernetes.
+Skills: CI/CD, Terraform, Kubernetes, Jenkins
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Scikit-learn, NLP, Deep Learning
+Preferred Skills: FastAPI, Docker
+Minimum Experience: 1 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: DevOps Engineer exploring new opportunities, background in Linux, Kubernetes, AWS.
+Skills: Linux, K8s, AWS, Terraform
+Experience: 0 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, TypeScript, HTML, Redux
+Preferred Skills: Jest, Webpack
+Minimum Experience: 4 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Developer transitioning into AI/ML Engineer with hands-on work in TensorFlow, NLP. Proficient in TensorFlow, NLP, AWS, FastAPI. Work History: Software Engineer (2023 - 2026) Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, NLP, TensorFlow, Python
+Preferred Skills: Docker, SQL
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Backend Developer exploring new opportunities, background in Python, Microservices, PostgreSQL.
+Skills: Python, Microservices, PostgreSQL, Node.js, JS, HTML
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: Frontend Developer
+Mandatory Skills: React, JavaScript, HTML, Tailwind CSS
+Preferred Skills: REST APIs, Webpack
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in React, JavaScript.
+Skills: React, JavaScript, Jest, REST APIs
+Experience: 2 years of professional experience.","Job Title: Frontend Developer
+Mandatory Skills: React, TypeScript, JavaScript, HTML
+Preferred Skills: Figma, REST APIs
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Docker, Jenkins.
+Skills: Docker, Jenkins, Prometheus, Python
+Experience: 2 years of professional experience.
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Docker, Jenkins, CI/CD
+Preferred Skills: Python, Grafana
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Data Analyst exploring new opportunities, background in Excel, Power BI, Statistics.
+Skills: Excel, Power BI, Statistics, SQL
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: Frontend Developer
+Mandatory Skills: HTML, JavaScript, CSS, Tailwind CSS
+Preferred Skills: Git, REST APIs
+Minimum Experience: 2 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Data Analyst delivering production systems using Excel, Tableau, Python.
+Skills: Excel, Tableau, Python, Data Visualization, Pandas, NumPy
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Excel, Tableau, Python, Data Visualization
+Preferred Skills: NumPy, BigQuery
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using AWS, Docker, Kubernetes.
+Skills: AWS, Docker, Kubernetes, Jenkins, Bash, Prometheus
+Experience: 7 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: AWS, Docker, Kubernetes, Jenkins
+Preferred Skills: Prometheus, Bash
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Jenkins, Terraform, Docker.
+Skills: Jenkins, Terraform, Docker, Kubernetes, Bash, Python
+Work History: Software Engineer (2020 - 2026)
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, Terraform, Docker, Kubernetes
+Preferred Skills: Grafana, Prometheus
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Python, Scikit-learn.
+Skills: Python, Scikit-learn, Git, SQL
+Experience: 0 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Scikit-learn, Python, PyTorch
+Preferred Skills: FastAPI, Git
+Minimum Experience: 1 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using SQL, Statistics, Python.
+Skills: SQL, Statistics, Python, Excel, BigQuery, NumPy
+Experience: 5 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: SQL, Statistics, Python, Excel
+Preferred Skills: BigQuery, R
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Java, Python.
+Skills: Java, Python, Docker, Git
+Experience: 0 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: Node.js, Python, Java, REST APIs
+Preferred Skills: Git, Docker
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Python, Tableau.
+Skills: Python, Tableau, Pandas, NumPy
+Experience: 1 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Python, Statistics, Data Visualization, Tableau
+Preferred Skills: A/B Testing, NumPy
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Frontend Developer exploring new opportunities, background in JavaScript, Tailwind CSS, Redux.
+Skills: JavaScript, Tailwind CSS, Redux, CSS
+Work History: Software Engineer (2024 - 2026)
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: Microservices, Java, Node.js, SQL
+Preferred Skills: Kubernetes, Git
+Minimum Experience: 2 years
+Required Qualification: MCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in Python, Tableau, Data Visualization.
+Skills: Python, Tableau, Data Visualization, Power BI, React, Tailwind CSS
+Work History: Software Engineer (2025 - 2026)
+Education: B.Sc. in Statistics","Job Title: Frontend Developer
+Mandatory Skills: React, JavaScript, HTML, Tailwind CSS
+Preferred Skills: Figma, Next.js
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Frontend Developer exploring new opportunities, background in Tailwind CSS, React, Redux. Proficient in Tailwind CSS, React, Redux, CSS, PyTorch, Deep Learning. Experience: 2 years of professional experience. Education: High School Diploma","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, Deep Learning, PyTorch, Scikit-learn
+Preferred Skills: FastAPI, Docker
+Minimum Experience: 1 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Frontend Developer delivering production systems using React, Redux, CSS.
+Skills: React, Redux, CSS, HTML, Jest, Git
+Experience: 7 years of professional experience.
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: React, Redux, CSS, HTML
+Preferred Skills: Figma, Next.js
+Minimum Experience: 4 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using JavaScript, HTML, Tailwind CSS.
+Skills: JavaScript, HTML, Tailwind CSS, TypeScript, Git, Webpack
+Experience: 4 years of professional experience.
+Education: B.Tech in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, HTML, Tailwind CSS, TypeScript
+Preferred Skills: Next.js, Figma
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Scikit-learn, NLP, PyTorch.
+Skills: Scikit-learn, NLP, PyTorch, Python
+Experience: 2 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: Frontend Developer
+Mandatory Skills: Redux, TypeScript, JavaScript, CSS
+Preferred Skills: REST APIs, Figma
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Backend Developer delivering production systems using Python, Microservices, PostgreSQL.
+Skills: Python, Microservices, PostgreSQL, Node.js, Git, AWS
+Experience: 5 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Python, Microservices, PostgreSQL, Node.js
+Preferred Skills: CI/CD, Git
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in PyTorch, Scikit-learn.
+Skills: PyTorch, sklearn, AWS, Docker
+Experience: 0 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, Scikit-learn, TensorFlow, PyTorch
+Preferred Skills: MLflow, Git
+Minimum Experience: 1 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Data Analyst exploring new opportunities, background in Tableau, Excel, Python. Proficient in Tableau, Excel, Python, Power BI. Experience: 2 years of professional experience. Education: B.Com","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, PyTorch, Machine Learning, Deep Learning
+Preferred Skills: AWS, Docker
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Tableau, Data Visualization.
+Skills: Tableau, Data Visualization, BigQuery, Pandas
+Experience: 4 years of professional experience.","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Tableau, SQL, Python
+Preferred Skills: NumPy, ETL
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Seasoned AI/ML Engineer delivering production systems using Python, Deep Learning, Scikit-learn. Proficient in Python, Deep Learning, sklearn, NLP, SQL, AWS. Experience: 5 years of professional experience. Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Deep Learning, Scikit-learn, NLP
+Preferred Skills: Docker, AWS
+Minimum Experience: 4 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Docker, Jenkins, AWS.
+Skills: Docker, Jenkins, AWS, Kubernetes, Prometheus, Bash
+Work History: Software Engineer (2024 - 2026)
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Jenkins, AWS, Kubernetes
+Preferred Skills: Prometheus, Python
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Python, TensorFlow.
+Skills: Python, TensorFlow, AWS, SQL
+Experience: 0 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Python, Scikit-learn, PyTorch
+Preferred Skills: FastAPI, Docker
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Java, REST APIs, SQL.
+Skills: Java, REST APIs, SQL, Microservices, Kubernetes, AWS
+Experience: 5 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: Java, REST APIs, SQL, Microservices
+Preferred Skills: CI/CD, Kubernetes
+Minimum Experience: 3 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Data Analyst exploring new opportunities, background in SQL, Excel, Data Visualization.
+Skills: SQL, Excel, Data Visualization, Python
+Experience: 0 years of professional experience.
+Education: MBA in Business Analytics","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Machine Learning, PyTorch, TensorFlow
+Preferred Skills: SQL, Git
+Minimum Experience: 2 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Power BI, Tableau.
+Skills: Power BI, Tableau, A/B Testing, ETL
+Experience: 4 years of professional experience.","Job Title: Data Analyst
+Mandatory Skills: Power BI, Python, Tableau, Excel
+Preferred Skills: Pandas, BigQuery
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Backend Developer exploring new opportunities, background in Microservices, SQL, Java. Proficient in Microservices, SQL, Java, Python. Experience: 0 years of professional experience. Education: B.Tech in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: Redux, React, TypeScript, JavaScript
+Preferred Skills: Git, Jest
+Minimum Experience: 3 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using PyTorch, Deep Learning, Python.
+Skills: PyTorch, Deep Learning, Python, NLP, Docker, SQL
+Experience: 2 years of professional experience.
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, Deep Learning, Python, NLP
+Preferred Skills: AWS, Git
+Minimum Experience: 2 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Node.js, REST APIs, Python.
+Skills: Node.js, REST APIs, Python, Java, Git, Redis
+Work History: Software Engineer (2021 - 2026)
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Node.js, REST APIs, Python, Java
+Preferred Skills: Git, AWS
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using PyTorch, Deep Learning, Scikit-learn.
+Skills: PyTorch, DL, Scikit-learn, TensorFlow, AWS, MLflow
+Experience: 7 years of professional experience.
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, Deep Learning, Scikit-learn, TensorFlow
+Preferred Skills: Docker, SQL
+Minimum Experience: 4 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in PyTorch, NLP, Scikit-learn.
+Skills: PyTorch, NLP, Scikit-learn, Machine Learning
+Experience: 2 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Kubernetes, AWS, Docker
+Preferred Skills: Grafana, Ansible
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Backend Developer delivering production systems using Microservices, PostgreSQL, Node.js.
+Skills: Microservices, PostgreSQL, Node.js, Python, Docker, Kubernetes
+Work History: Software Engineer (2021 - 2026)
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Microservices, PostgreSQL, Node.js, Python
+Preferred Skills: CI/CD, Kubernetes
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Backend Developer exploring new opportunities, background in SQL, PostgreSQL, Java.
+Skills: SQL, PostgreSQL, Java, Microservices
+Work History: Software Engineer (2024 - 2026)
+Education: High School Diploma","Job Title: Frontend Developer
+Mandatory Skills: CSS, Tailwind CSS, HTML, TypeScript
+Preferred Skills: Next.js, Webpack
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Developer transitioning into Frontend Developer with hands-on work in TypeScript, Redux. Proficient in TypeScript, Redux, Figma, Next.js. Work History: Software Engineer (2022 - 2026) Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: Redux, TypeScript, Tailwind CSS, React
+Preferred Skills: Next.js, Git
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Python, PyTorch.
+Skills: Python, PyTorch, AWS, MLflow
+Experience: 4 years of professional experience.
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, Python, Deep Learning, PyTorch
+Preferred Skills: Docker, AWS
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Developer transitioning into Backend Developer with hands-on work in REST APIs, Node.js. Proficient in REST APIs, Node.js, Redis, Kubernetes. Work History: Software Engineer (2022 - 2026) Education: MCA","Job Title: Backend Developer
+Mandatory Skills: Microservices, Node.js, REST APIs, PostgreSQL
+Preferred Skills: AWS, Redis
+Minimum Experience: 4 years
+Required Qualification: MCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Backend Developer exploring new opportunities, background in REST APIs, Microservices, Node.js.
+Skills: REST APIs, Microservices, Node.js, Python
+Experience: 1 years of professional experience.
+Education: High School Diploma","Job Title: AI/ML Engineer
+Mandatory Skills: Python, NLP, Machine Learning, Scikit-learn
+Preferred Skills: Git, Docker
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in AWS, Docker.
+Skills: AWS, Docker, Grafana, Bash
+Experience: 2 years of professional experience.
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Jenkins, Linux, AWS
+Preferred Skills: Python, Ansible
+Minimum Experience: 2 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Tableau, Power BI.
+Skills: Tableau, Power BI, ETL, A/B Testing
+Experience: 2 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Statistics, Data Visualization, Power BI, Tableau
+Preferred Skills: ETL, Pandas
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Scikit-learn, TensorFlow, Deep Learning.
+Skills: Scikit-learn, TensorFlow, Deep Learning, Python, Docker, MLflow
+Work History: Software Engineer (2020 - 2026)
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, TensorFlow, Deep Learning, Python
+Preferred Skills: AWS, FastAPI
+Minimum Experience: 5 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Microservices, Java.
+Skills: Microservices, Java, CI/CD, Git
+Work History: Software Engineer (2025 - 2026)","Job Title: Backend Developer
+Mandatory Skills: Java, Microservices, Node.js, REST APIs
+Preferred Skills: Docker, Kubernetes
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in React, Tailwind CSS.
+Skills: React, Tailwind CSS, Jest, Next.js
+Work History: Software Engineer (2023 - 2026)","Job Title: Frontend Developer
+Mandatory Skills: React, HTML, Tailwind CSS, CSS
+Preferred Skills: Jest, Webpack
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Power BI, Statistics.
+Skills: Power BI, Statistics, Pandas, R
+Experience: 0 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Power BI, Python, Statistics, SQL
+Preferred Skills: ETL, BigQuery
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Tableau, Statistics, Power BI.
+Skills: Tableau, Statistics, Power BI, Data Visualization, A/B Testing, R
+Experience: 2 years of professional experience.
+Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: Tableau, Statistics, Power BI, Data Visualization
+Preferred Skills: A/B Testing, NumPy
+Minimum Experience: 1 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Seasoned Backend Developer delivering production systems using Microservices, REST APIs, Python. Proficient in Microservices, REST APIs, Python, Java, Docker, Redis. Experience: 3 years of professional experience. Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Microservices, REST APIs, Python, Java
+Preferred Skills: Kubernetes, AWS
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using TensorFlow, Deep Learning, PyTorch.
+Skills: TensorFlow, DL, PyTorch, Scikit-learn, MLflow, Docker
+Work History: Software Engineer (2021 - 2026)
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Deep Learning, PyTorch, Scikit-learn
+Preferred Skills: FastAPI, Git
+Minimum Experience: 2 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in PyTorch, Scikit-learn.
+Skills: PyTorch, Scikit-learn, FastAPI, Git
+Experience: 3 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Deep Learning, Scikit-learn, PyTorch
+Preferred Skills: SQL, AWS
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in Jenkins, Linux, AWS.
+Skills: Jenkins, Linux, AWS, CI/CD
+Work History: Software Engineer (2024 - 2026)
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Excel, Statistics, SQL, Data Visualization
+Preferred Skills: NumPy, A/B Testing
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Backend Developer exploring new opportunities, background in SQL, Node.js, Java.
+Skills: SQL, Node.js, Java, Python
+Work History: Software Engineer (2024 - 2026)
+Education: BCA","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Deep Learning, PyTorch, TensorFlow
+Preferred Skills: Git, Docker
+Minimum Experience: 1 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using NLP, Python, Machine Learning.
+Skills: NLP, Python, Machine Learning, Scikit-learn, MLflow, SQL
+Experience: 5 years of professional experience.
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Python, Machine Learning, Scikit-learn
+Preferred Skills: Git, FastAPI
+Minimum Experience: 3 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in PostgreSQL, Java.
+Skills: PostgreSQL, Java, Docker, AWS
+Work History: Software Engineer (2024 - 2026)
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, Microservices, REST APIs, Java
+Preferred Skills: Git, Redis
+Minimum Experience: 2 years
+Required Qualification: MCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Microservices, Node.js.
+Skills: Microservices, Node.js, AWS, CI/CD
+Experience: 4 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Node.js, Microservices, Java, PostgreSQL
+Preferred Skills: CI/CD, Docker
+Minimum Experience: 5 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Terraform, CI/CD, Docker.
+Skills: Terraform, CI/CD, Docker, Jenkins, Bash, Prometheus
+Experience: 4 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, CI/CD, Docker, Jenkins
+Preferred Skills: Bash, Prometheus
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using NLP, Machine Learning, PyTorch.
+Skills: NLP, Machine Learning, PyTorch, Deep Learning, Git, MLflow
+Experience: 6 years of professional experience.
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Machine Learning, PyTorch, Deep Learning
+Preferred Skills: AWS, SQL
+Minimum Experience: 5 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in TypeScript, CSS.
+Skills: TypeScript, CSS, Webpack, Git
+Experience: 2 years of professional experience.","Job Title: Frontend Developer
+Mandatory Skills: Redux, Tailwind CSS, CSS, TypeScript
+Preferred Skills: Figma, Next.js
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Machine Learning, NLP, Scikit-learn.
+Skills: Machine Learning, NLP, Scikit-learn, TensorFlow, Docker, AWS
+Experience: 4 years of professional experience.
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, NLP, Scikit-learn, TensorFlow
+Preferred Skills: SQL, MLflow
+Minimum Experience: 2 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Tableau, Excel.
+Skills: Tableau, Excel, Pandas, NumPy
+Work History: Software Engineer (2023 - 2026)
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Excel, Tableau, SQL, Python
+Preferred Skills: A/B Testing, R
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Python, Excel.
+Skills: Python, Excel, Pandas, NumPy
+Experience: 2 years of professional experience.
+Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: Tableau, Python, Excel, Data Visualization
+Preferred Skills: ETL, R
+Minimum Experience: 2 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Machine Learning, TensorFlow.
+Skills: Machine Learning, TensorFlow, AWS, MLflow
+Experience: 5 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, NLP, Scikit-learn, Machine Learning
+Preferred Skills: Docker, SQL
+Minimum Experience: 5 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Data Analyst exploring new opportunities, background in Data Visualization, Tableau, Statistics. Proficient in Data Visualization, Tableau, Statistics, SQL. Experience: 1 years of professional experience. Education: B.Com","Job Title: Frontend Developer
+Mandatory Skills: HTML, React, TypeScript, Tailwind CSS
+Preferred Skills: Next.js, Figma
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in Redux, Tailwind CSS.
+Skills: Redux, Tailwind CSS, Jest, Webpack
+Work History: Software Engineer (2024 - 2026)
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: Tailwind CSS, Redux, CSS, JavaScript
+Preferred Skills: REST APIs, Figma
+Minimum Experience: 3 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Node.js, Python, Java.
+Skills: Node.js, Python, Java, PostgreSQL, Kubernetes, AWS
+Work History: Software Engineer (2024 - 2026)
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Node.js, Python, Java, PostgreSQL
+Preferred Skills: Git, Docker
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Statistics, Excel.
+Skills: Statistics, Excel, Pandas, R
+Work History: Software Engineer (2024 - 2026)","Job Title: Data Analyst
+Mandatory Skills: Excel, Data Visualization, Tableau, Statistics
+Preferred Skills: R, NumPy
+Minimum Experience: 2 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Scikit-learn, NLP.
+Skills: sklearn, NLP, SQL, FastAPI
+Experience: 3 years of professional experience.","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, NLP, Deep Learning, Python
+Preferred Skills: FastAPI, AWS
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in TensorFlow, Deep Learning.
+Skills: TensorFlow, Deep Learning, AWS, Git
+Work History: Software Engineer (2022 - 2026)
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, Deep Learning, PyTorch, Scikit-learn
+Preferred Skills: Git, Docker
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in PostgreSQL, REST APIs.
+Skills: PostgreSQL, REST APIs, Git, CI/CD
+Work History: Software Engineer (2021 - 2026)
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Python, PostgreSQL, SQL, REST APIs
+Preferred Skills: Redis, AWS
+Minimum Experience: 5 years
+Required Qualification: MCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Data Analyst exploring new opportunities, background in Python, Tableau, Data Visualization.
+Skills: Python, Tableau, Data Visualization, Power BI, Jenkins, Docker
+Experience: 0 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Jenkins, AWS, Kubernetes
+Preferred Skills: Python, Grafana
+Minimum Experience: 2 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: DevOps Engineer exploring new opportunities, background in AWS, Kubernetes, Docker.
+Skills: AWS, Kubernetes, Docker, CI/CD
+Experience: 0 years of professional experience.
+Education: MCA","Job Title: Data Analyst
+Mandatory Skills: Excel, Power BI, Data Visualization, SQL
+Preferred Skills: BigQuery, A/B Testing
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: DevOps Engineer exploring new opportunities, background in Linux, CI/CD, Kubernetes.
+Skills: Linux, CI/CD, Kubernetes, Docker
+Work History: Software Engineer (2025 - 2026)
+Education: B.Sc. in IT","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, PyTorch, NLP, Scikit-learn
+Preferred Skills: Docker, FastAPI
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in NLP, Deep Learning.
+Skills: NLP, Deep Learning, Docker, Git
+Work History: Software Engineer (2022 - 2026)
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, PyTorch, Scikit-learn, NLP
+Preferred Skills: Docker, Git
+Minimum Experience: 5 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in HTML, JavaScript.
+Skills: HTML, JavaScript, Webpack, REST APIs
+Work History: Software Engineer (2024 - 2026)
+Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: Tailwind CSS, HTML, CSS, JavaScript
+Preferred Skills: Next.js, Jest
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Jenkins, CI/CD.
+Skills: Jenkins, CI/CD, Bash, Grafana
+Experience: 1 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: AWS, Jenkins, Docker, CI/CD
+Preferred Skills: Bash, Git
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using Redux, JavaScript, HTML.
+Skills: Redux, JavaScript, HTML, Tailwind CSS, Webpack, Jest
+Experience: 1 years of professional experience.
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: Redux, JavaScript, HTML, Tailwind CSS
+Preferred Skills: REST APIs, Next.js
+Minimum Experience: 1 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Backend Developer exploring new opportunities, background in Node.js, SQL, Microservices.
+Skills: Node.js, SQL, Microservices, REST APIs, TypeScript, JavaScript
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, HTML, JavaScript, Redux
+Preferred Skills: Figma, REST APIs
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Frontend Developer delivering production systems using Redux, CSS, React.
+Skills: Redux, CSS, React, TypeScript, Jest, Figma
+Work History: Software Engineer (2022 - 2026)
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: Redux, CSS, React, TypeScript
+Preferred Skills: Figma, Git
+Minimum Experience: 4 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Seasoned AI/ML Engineer delivering production systems using NLP, Machine Learning, Deep Learning. Proficient in NLP, Machine Learning, Deep Learning, PyTorch, FastAPI, SQL. Experience: 5 years of professional experience. Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Machine Learning, Deep Learning, PyTorch
+Preferred Skills: FastAPI, SQL
+Minimum Experience: 4 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Machine Learning, Scikit-learn, TensorFlow.
+Skills: Machine Learning, Scikit-learn, TensorFlow, NLP
+Experience: 1 years of professional experience.
+Education: M.Tech in AI","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, Tailwind CSS, HTML, Redux
+Preferred Skills: Git, REST APIs
+Minimum Experience: 1 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Seasoned Data Analyst delivering production systems using Statistics, Data Visualization, Tableau. Proficient in Statistics, Data Visualization, Tableau, Python, R, Pandas. Experience: 1 years of professional experience. Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Statistics, Data Visualization, Tableau, Python
+Preferred Skills: ETL, NumPy
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Developer transitioning into Frontend Developer with hands-on work in React, HTML. Proficient in React, HTML, Figma, Jest. Work History: Software Engineer (2023 - 2026)","Job Title: Frontend Developer
+Mandatory Skills: CSS, Tailwind CSS, React, HTML
+Preferred Skills: Git, REST APIs
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Excel, Power BI, Tableau.
+Skills: Excel, Power BI, Tableau, Python, BigQuery, A/B Testing
+Experience: 5 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Excel, Power BI, Tableau, Python
+Preferred Skills: BigQuery, NumPy
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Docker, Terraform.
+Skills: Docker, Terraform, Grafana, Prometheus
+Experience: 5 years of professional experience.","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Docker, Linux, AWS
+Preferred Skills: Ansible, Python
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in SQL, Java.
+Skills: SQL, Java, AWS, Git
+Experience: 0 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, SQL, Python, Java
+Preferred Skills: AWS, Redis
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Linux, Jenkins.
+Skills: Linux, Jenkins, Git, Prometheus
+Experience: 2 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, Terraform, Linux, Docker
+Preferred Skills: Grafana, Bash
+Minimum Experience: 2 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Python, Scikit-learn, PyTorch.
+Skills: Python, Scikit-learn, PyTorch, TensorFlow, Git, SQL
+Experience: 6 years of professional experience.
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Scikit-learn, PyTorch, TensorFlow
+Preferred Skills: MLflow, AWS
+Minimum Experience: 4 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Tableau, SQL, Power BI.
+Skills: Tableau, SQL, Power BI, Excel, ETL, BigQuery
+Experience: 1 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Tableau, SQL, Power BI, Excel
+Preferred Skills: ETL, A/B Testing
+Minimum Experience: 1 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Java, Microservices, PostgreSQL.
+Skills: Java, Microservices, PostgreSQL, SQL, Docker, Kubernetes
+Experience: 3 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: Java, Microservices, PostgreSQL, SQL
+Preferred Skills: Kubernetes, CI/CD
+Minimum Experience: 2 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Scikit-learn, TensorFlow.
+Skills: sklearn, TensorFlow, MLflow, Git
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, TensorFlow, Scikit-learn, PyTorch
+Preferred Skills: Git, SQL
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Tableau, SQL.
+Skills: Tableau, SQL, Pandas, A/B Testing
+Experience: 0 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, SQL, Power BI, Tableau
+Preferred Skills: BigQuery, NumPy
+Minimum Experience: 1 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in CI/CD, AWS, Terraform.
+Skills: CI/CD, AWS, Terraform, Jenkins
+Work History: Software Engineer (2025 - 2026)
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, TensorFlow, Machine Learning, PyTorch
+Preferred Skills: Docker, FastAPI
+Minimum Experience: 5 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Backend Developer exploring new opportunities, background in SQL, Microservices, Java. Proficient in SQL, Microservices, Java, Python. Experience: 0 years of professional experience. Education: B.Tech in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: CSS, Redux, React, JavaScript
+Preferred Skills: Git, Next.js
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in Excel, Power BI, Tableau.
+Skills: Excel, Power BI, Tableau, Data Visualization
+Experience: 1 years of professional experience.
+Education: MBA in Business Analytics","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Docker, Kubernetes, Terraform
+Preferred Skills: Grafana, Prometheus
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: DevOps Engineer exploring new opportunities, background in Docker, CI/CD, Jenkins.
+Skills: Docker, CI/CD, Jenkins, AWS
+Experience: 0 years of professional experience.
+Education: MCA","Job Title: Data Analyst
+Mandatory Skills: Statistics, Tableau, Python, Excel
+Preferred Skills: NumPy, Pandas
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in Redux, JavaScript.
+Skills: Redux, JavaScript, Webpack, REST APIs
+Work History: Software Engineer (2024 - 2026)
+Education: B.Tech in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: Redux, React, HTML, JavaScript
+Preferred Skills: Next.js, Jest
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Data Analyst exploring new opportunities, background in Power BI, Tableau, Data Visualization.
+Skills: Power BI, Tableau, Data Visualization, Statistics
+Experience: 0 years of professional experience.
+Education: B.Com","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Kubernetes, Linux, Jenkins
+Preferred Skills: Bash, Git
+Minimum Experience: 5 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Deep Learning, Machine Learning, NLP.
+Skills: Deep Learning, Machine Learning, NLP, Scikit-learn
+Experience: 0 years of professional experience.
+Education: B.E. in Information Technology","Job Title: Data Analyst
+Mandatory Skills: Statistics, Python, Power BI, Data Visualization
+Preferred Skills: R, Pandas
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Frontend Developer exploring new opportunities, background in Tailwind CSS, Redux, JavaScript.
+Skills: Tailwind CSS, Redux, JavaScript, HTML
+Work History: Software Engineer (2025 - 2026)
+Education: B.Sc. in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Node.js, Java, SQL, Python
+Preferred Skills: Docker, CI/CD
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Seasoned Data Analyst delivering production systems using Power BI, Python, Data Visualization. Proficient in Power BI, Python, Data Visualization, SQL, Pandas, ETL. Work History: Software Engineer (2023 - 2026) Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Power BI, Python, Data Visualization, SQL
+Preferred Skills: R, A/B Testing
+Minimum Experience: 3 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Backend Developer exploring new opportunities, background in Python, Microservices, SQL.
+Skills: Python, Microservices, SQL, Node.js, Python, Machine Learning
+Work History: Software Engineer (2025 - 2026)
+Education: BCA","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, Python, TensorFlow, Scikit-learn
+Preferred Skills: SQL, AWS
+Minimum Experience: 1 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in PostgreSQL, Node.js.
+Skills: PostgreSQL, Node.js, Git, Redis
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: SQL, Python, PostgreSQL, Node.js
+Preferred Skills: Kubernetes, Redis
+Minimum Experience: 2 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in SQL, Tableau.
+Skills: SQL, Tableau, Pandas, ETL
+Experience: 3 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Tableau, Python, Data Visualization, SQL
+Preferred Skills: A/B Testing, R
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Seasoned DevOps Engineer delivering production systems using Jenkins, AWS, Docker. Proficient in Jenkins, AWS, Docker, Terraform, Ansible, Grafana. Experience: 3 years of professional experience. Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, AWS, Docker, Terraform
+Preferred Skills: Grafana, Bash
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Kubernetes, Jenkins, Terraform.
+Skills: Kubernetes, Jenkins, Terraform, CI/CD, Prometheus, Git
+Experience: 7 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Jenkins, Terraform, CI/CD
+Preferred Skills: Python, Git
+Minimum Experience: 4 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Machine Learning, Deep Learning, PyTorch.
+Skills: Machine Learning, Deep Learning, PyTorch, NLP
+Experience: 2 years of professional experience.
+Education: High School Diploma","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Power BI, Python, Tableau
+Preferred Skills: ETL, BigQuery
+Minimum Experience: 3 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in SQL, Data Visualization, Python.
+Skills: SQL, Data Visualization, Python, Tableau, TypeScript, Tailwind CSS
+Experience: 0 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, HTML, TypeScript, Tailwind CSS
+Preferred Skills: REST APIs, Webpack
+Minimum Experience: 3 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Backend Developer exploring new opportunities, background in Python, PostgreSQL, Node.js.
+Skills: Python, PostgreSQL, Node.js, Java
+Experience: 2 years of professional experience.
+Education: High School Diploma","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, Python, NLP, Scikit-learn
+Preferred Skills: FastAPI, SQL
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Power BI, Python.
+Skills: Power BI, Python, A/B Testing, NumPy
+Experience: 4 years of professional experience.","Job Title: Data Analyst
+Mandatory Skills: Power BI, Excel, SQL, Python
+Preferred Skills: NumPy, Pandas
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"AI/ML Engineer exploring new opportunities, background in Deep Learning, TensorFlow, PyTorch. Proficient in Deep Learning, TensorFlow, PyTorch, Python, Tableau, SQL. Experience: 0 years of professional experience. Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Power BI, SQL, Data Visualization, Tableau
+Preferred Skills: Pandas, R
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Data Analyst exploring new opportunities, background in Statistics, Python, Excel. Proficient in Statistics, Python, Excel, Power BI. Experience: 0 years of professional experience. Education: High School Diploma","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, Python, Deep Learning, TensorFlow
+Preferred Skills: MLflow, AWS
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in JavaScript, HTML.
+Skills: JavaScript, HTML, Next.js, Jest
+Experience: 3 years of professional experience.","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, HTML, React, Redux
+Preferred Skills: Webpack, Jest
+Minimum Experience: 3 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in NLP, Machine Learning.
+Skills: NLP, Machine Learning, FastAPI, Docker
+Experience: 1 years of professional experience.","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, NLP, Deep Learning, Python
+Preferred Skills: Git, MLflow
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Kubernetes, CI/CD, Jenkins.
+Skills: Kubernetes, CI/CD, Jenkins, Docker, Bash, Grafana
+Experience: 8 years of professional experience.
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, CI/CD, Jenkins, Docker
+Preferred Skills: Grafana, Prometheus
+Minimum Experience: 5 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in NLP, PyTorch.
+Skills: NLP, PyTorch, Git, MLflow
+Experience: 4 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, TensorFlow, Scikit-learn, NLP
+Preferred Skills: AWS, MLflow
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Statistics, Tableau, Excel.
+Skills: Statistics, Tableau, Excel, Data Visualization, A/B Testing, NumPy
+Work History: Software Engineer (2022 - 2026)
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Statistics, Tableau, Excel, Data Visualization
+Preferred Skills: A/B Testing, NumPy
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Frontend Developer exploring new opportunities, background in React, Tailwind CSS, JavaScript.
+Skills: React, Tailwind CSS, JavaScript, Redux, Excel, Data Visualization
+Experience: 1 years of professional experience.
+Education: B.E. in Computer Engineering","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Power BI, Excel, SQL
+Preferred Skills: ETL, R
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Frontend Developer exploring new opportunities, background in Tailwind CSS, React, Redux.
+Skills: Tailwind CSS, React, Redux, CSS
+Work History: Software Engineer (2025 - 2026)
+Education: High School Diploma","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Power BI, Tableau, Python
+Preferred Skills: R, A/B Testing
+Minimum Experience: 4 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Scikit-learn, NLP, Deep Learning.
+Skills: Scikit-learn, NLP, Deep Learning, Python, MLflow, FastAPI
+Experience: 7 years of professional experience.
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, NLP, Deep Learning, Python
+Preferred Skills: Docker, MLflow
+Minimum Experience: 5 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in Kubernetes, AWS, Terraform.
+Skills: Kubernetes, AWS, Terraform, Jenkins
+Experience: 2 years of professional experience.
+Education: B.E. in Electronics","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, Deep Learning, TensorFlow, Python
+Preferred Skills: FastAPI, Docker
+Minimum Experience: 2 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in Data Visualization, Tableau, Power BI.
+Skills: Data Visualization, Tableau, Power BI, SQL, Node.js, Microservices
+Work History: Software Engineer (2024 - 2026)
+Education: B.Com","Job Title: Backend Developer
+Mandatory Skills: SQL, Node.js, Python, Microservices
+Preferred Skills: Redis, Git
+Minimum Experience: 1 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Developer transitioning into DevOps Engineer with hands-on work in Kubernetes, Linux. Proficient in K8s, Linux, Bash, Prometheus. Experience: 2 years of professional experience. Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Jenkins, Kubernetes, Terraform
+Preferred Skills: Bash, Python
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Data Analyst exploring new opportunities, background in Statistics, SQL, Python.
+Skills: Statistics, SQL, Python, Power BI
+Work History: Software Engineer (2024 - 2026)
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: Node.js, Microservices, Java, Python
+Preferred Skills: Git, Kubernetes
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Microservices, REST APIs.
+Skills: Microservices, REST APIs, Kubernetes, Redis
+Experience: 4 years of professional experience.","Job Title: Backend Developer
+Mandatory Skills: Java, Microservices, REST APIs, PostgreSQL
+Preferred Skills: Redis, Docker
+Minimum Experience: 5 years
+Required Qualification: MCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Deep Learning, Machine Learning, Scikit-learn.
+Skills: DL, Machine Learning, Scikit-learn, NLP, AWS, FastAPI
+Experience: 4 years of professional experience.
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, Machine Learning, Scikit-learn, NLP
+Preferred Skills: FastAPI, SQL
+Minimum Experience: 2 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Terraform, Kubernetes.
+Skills: Terraform, Kubernetes, Prometheus, Bash
+Work History: Software Engineer (2022 - 2026)","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Jenkins, Kubernetes, AWS
+Preferred Skills: Bash, Grafana
+Minimum Experience: 4 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using CSS, JavaScript, Tailwind CSS.
+Skills: CSS, JavaScript, Tailwind CSS, TypeScript, Jest, Figma
+Experience: 4 years of professional experience.
+Education: B.Sc. in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: CSS, JavaScript, Tailwind CSS, TypeScript
+Preferred Skills: Next.js, Jest
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using CI/CD, Terraform, Jenkins.
+Skills: CI/CD, Terraform, Jenkins, Docker, Prometheus, Ansible
+Experience: 3 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, Terraform, Jenkins, Docker
+Preferred Skills: Grafana, Git
+Minimum Experience: 2 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Docker, AWS.
+Skills: Docker, AWS, Bash, Python
+Experience: 5 years of professional experience.
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, Docker, Jenkins, AWS
+Preferred Skills: Ansible, Prometheus
+Minimum Experience: 5 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Microservices, PostgreSQL.
+Skills: Microservices, PostgreSQL, AWS, Redis
+Experience: 2 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: SQL, REST APIs, PostgreSQL, Microservices
+Preferred Skills: CI/CD, Docker
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in SQL, Tableau.
+Skills: SQL, Tableau, NumPy, A/B Testing
+Experience: 0 years of professional experience.","Job Title: Data Analyst
+Mandatory Skills: SQL, Python, Tableau, Statistics
+Preferred Skills: A/B Testing, NumPy
+Minimum Experience: 1 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in Linux, Docker, Kubernetes.
+Skills: Linux, Docker, Kubernetes, Terraform, Microservices, SQL
+Work History: Software Engineer (2024 - 2026)
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: SQL, REST APIs, Java, Microservices
+Preferred Skills: Git, Redis
+Minimum Experience: 3 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Backend Developer exploring new opportunities, background in REST APIs, Node.js, PostgreSQL.
+Skills: REST APIs, Node.js, PostgreSQL, SQL
+Experience: 0 years of professional experience.
+Education: BCA","Job Title: Data Analyst
+Mandatory Skills: Statistics, Power BI, Data Visualization, Python
+Preferred Skills: Pandas, R
+Minimum Experience: 5 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Frontend Developer exploring new opportunities, background in React, CSS, JavaScript. Proficient in React, CSS, JavaScript, Redux. Experience: 1 years of professional experience. Education: B.Tech in Information Technology","Job Title: Backend Developer
+Mandatory Skills: Microservices, PostgreSQL, SQL, REST APIs
+Preferred Skills: Git, CI/CD
+Minimum Experience: 4 years
+Required Qualification: MCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Excel, Data Visualization.
+Skills: Excel, Data Visualization, Pandas, NumPy
+Work History: Software Engineer (2025 - 2026)
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Excel, Data Visualization, Python, Power BI
+Preferred Skills: R, ETL
+Minimum Experience: 1 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Developer transitioning into AI/ML Engineer with hands-on work in PyTorch, Deep Learning. Proficient in PyTorch, Deep Learning, Git, AWS. Experience: 5 years of professional experience. Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, NLP, Deep Learning, Scikit-learn
+Preferred Skills: Docker, AWS
+Minimum Experience: 5 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Python, Deep Learning, PyTorch.
+Skills: Python, Deep Learning, PyTorch, TensorFlow, Git, FastAPI
+Work History: Software Engineer (2019 - 2026)
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Deep Learning, PyTorch, TensorFlow
+Preferred Skills: FastAPI, MLflow
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Developer transitioning into Data Analyst with hands-on work in Statistics, Tableau. Proficient in Statistics, Tableau, Pandas, R. Work History: Software Engineer (2021 - 2026)","Job Title: Data Analyst
+Mandatory Skills: Python, Tableau, Data Visualization, Statistics
+Preferred Skills: NumPy, BigQuery
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in REST APIs, Microservices.
+Skills: REST APIs, Microservices, AWS, Docker
+Experience: 2 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: REST APIs, SQL, Python, Microservices
+Preferred Skills: Docker, AWS
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using React, TypeScript, Tailwind CSS.
+Skills: React, TypeScript, Tailwind CSS, HTML, Next.js, Webpack
+Work History: Software Engineer (2023 - 2026)
+Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: React, TypeScript, Tailwind CSS, HTML
+Preferred Skills: Git, Jest
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using HTML, JavaScript, Tailwind CSS.
+Skills: HTML, JavaScript, Tailwind CSS, React, REST APIs, Figma
+Work History: Software Engineer (2019 - 2026)
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: HTML, JavaScript, Tailwind CSS, React
+Preferred Skills: Jest, Webpack
+Minimum Experience: 4 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in REST APIs, Microservices.
+Skills: REST APIs, Microservices, Git, CI/CD
+Experience: 1 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: Microservices, PostgreSQL, Java, REST APIs
+Preferred Skills: CI/CD, Git
+Minimum Experience: 1 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Kubernetes, Jenkins, CI/CD.
+Skills: Kubernetes, Jenkins, CI/CD, AWS, Git, Ansible
+Experience: 3 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Jenkins, CI/CD, AWS
+Preferred Skills: Bash, Python
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Docker, Jenkins, CI/CD.
+Skills: Docker, Jenkins, CI/CD, Terraform, Python, Prometheus
+Work History: Software Engineer (2020 - 2026)
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Jenkins, CI/CD, Terraform
+Preferred Skills: Git, Grafana
+Minimum Experience: 4 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Frontend Developer exploring new opportunities, background in Tailwind CSS, React, TypeScript.
+Skills: Tailwind CSS, React, TypeScript, JS
+Experience: 2 years of professional experience.
+Education: B.Sc. in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Python, SQL, Microservices, REST APIs
+Preferred Skills: AWS, Docker
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Deep Learning, TensorFlow.
+Skills: Deep Learning, TensorFlow, Git, MLflow
+Experience: 3 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Python, TensorFlow, Deep Learning, NLP
+Preferred Skills: Docker, MLflow
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Node.js, Microservices.
+Skills: Node.js, Microservices, AWS, K8s
+Experience: 3 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: Python, REST APIs, Microservices, Node.js
+Preferred Skills: CI/CD, Kubernetes
+Minimum Experience: 3 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Statistics, Tableau, Power BI.
+Skills: Statistics, Tableau, Power BI, Excel, Pandas, R
+Experience: 8 years of professional experience.
+Education: B.Com","Job Title: Data Analyst
+Mandatory Skills: Statistics, Tableau, Power BI, Excel
+Preferred Skills: R, ETL
+Minimum Experience: 5 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in CI/CD, Linux.
+Skills: CI/CD, Linux, Bash, Grafana
+Experience: 0 years of professional experience.","Job Title: DevOps Engineer
+Mandatory Skills: Linux, AWS, CI/CD, Docker
+Preferred Skills: Bash, Ansible
+Minimum Experience: 1 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Python, Tableau, Power BI.
+Skills: Python, Tableau, Power BI, Statistics, NumPy, A/B Testing
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Python, Tableau, Power BI, Statistics
+Preferred Skills: NumPy, BigQuery
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Python, Deep Learning, TensorFlow.
+Skills: Python, Deep Learning, TensorFlow, Machine Learning, FastAPI, Git
+Work History: Software Engineer (2022 - 2026)
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Deep Learning, TensorFlow, Machine Learning
+Preferred Skills: MLflow, SQL
+Minimum Experience: 2 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Frontend Developer exploring new opportunities, background in HTML, JavaScript, Redux.
+Skills: HTML, JavaScript, Redux, Tailwind CSS
+Experience: 1 years of professional experience.
+Education: B.Tech in Information Technology","Job Title: DevOps Engineer
+Mandatory Skills: AWS, Terraform, Linux, Docker
+Preferred Skills: Git, Bash
+Minimum Experience: 3 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Backend Developer delivering production systems using REST APIs, Node.js, SQL.
+Skills: REST APIs, Node.js, SQL, Postgres, Docker, Redis
+Work History: Software Engineer (2018 - 2026)
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: REST APIs, Node.js, SQL, PostgreSQL
+Preferred Skills: Docker, Git
+Minimum Experience: 5 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in CI/CD, Terraform, Jenkins.
+Skills: CI/CD, Terraform, Jenkins, Docker
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: CSS, TypeScript, JavaScript, Tailwind CSS
+Preferred Skills: REST APIs, Next.js
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: AI/ML Engineer exploring new opportunities, background in PyTorch, Scikit-learn, Machine Learning.
+Skills: PyTorch, Scikit-learn, Machine Learning, DL
+Work History: Software Engineer (2025 - 2026)
+Education: B.E. in Information Technology","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Docker, Jenkins, Kubernetes
+Preferred Skills: Bash, Ansible
+Minimum Experience: 2 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Developer transitioning into Data Analyst with hands-on work in Data Visualization, Tableau. Proficient in Data Visualization, Tableau, A/B Testing, R. Experience: 4 years of professional experience.","Job Title: Data Analyst
+Mandatory Skills: SQL, Python, Tableau, Data Visualization
+Preferred Skills: BigQuery, R
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in JavaScript, React.
+Skills: JavaScript, React, REST APIs, Figma
+Experience: 5 years of professional experience.
+Education: B.Tech in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, Tailwind CSS, React, TypeScript
+Preferred Skills: Jest, Figma
+Minimum Experience: 5 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Linux, Docker, Jenkins.
+Skills: Linux, Docker, Jenkins, Terraform, Ansible, Bash
+Experience: 6 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Docker, Jenkins, Terraform
+Preferred Skills: Grafana, Prometheus
+Minimum Experience: 3 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in TensorFlow, Machine Learning, Scikit-learn.
+Skills: TensorFlow, Machine Learning, Scikit-learn, Deep Learning
+Experience: 2 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: Frontend Developer
+Mandatory Skills: CSS, Redux, JavaScript, HTML
+Preferred Skills: Next.js, Jest
+Minimum Experience: 4 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in SQL, Excel.
+Skills: SQL, Excel, Pandas, R
+Work History: Software Engineer (2023 - 2026)
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Excel, Tableau, SQL, Python
+Preferred Skills: R, NumPy
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in HTML, CSS.
+Skills: HTML, CSS, Figma, Webpack
+Experience: 2 years of professional experience.
+Education: B.Tech in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: Tailwind CSS, CSS, Redux, HTML
+Preferred Skills: Figma, REST APIs
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Linux, Docker, AWS.
+Skills: Linux, Docker, AWS, Kubernetes, Grafana, Git
+Experience: 5 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Docker, AWS, Kubernetes
+Preferred Skills: Prometheus, Python
+Minimum Experience: 4 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in JavaScript, CSS.
+Skills: JavaScript, CSS, Figma, Jest
+Experience: 1 years of professional experience.","Job Title: Frontend Developer
+Mandatory Skills: Redux, JavaScript, TypeScript, CSS
+Preferred Skills: REST APIs, Jest
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Node.js, PostgreSQL.
+Skills: Node.js, PostgreSQL, Redis, Git
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Java, SQL, PostgreSQL, Node.js
+Preferred Skills: CI/CD, Kubernetes
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in SQL, Node.js.
+Skills: SQL, Node.js, Docker, Kubernetes
+Experience: 5 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Python, Node.js, SQL, Microservices
+Preferred Skills: Docker, Kubernetes
+Minimum Experience: 5 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Backend Developer delivering production systems using REST APIs, PostgreSQL, Python.
+Skills: REST APIs, Postgres, Python, Java, Git, Docker
+Experience: 3 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: REST APIs, PostgreSQL, Python, Java
+Preferred Skills: Git, CI/CD
+Minimum Experience: 1 years
+Required Qualification: BCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using React, Tailwind CSS, HTML.
+Skills: React, Tailwind CSS, HTML, Redux, REST APIs, Webpack
+Experience: 5 years of professional experience.
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: React, Tailwind CSS, HTML, Redux
+Preferred Skills: Git, Webpack
+Minimum Experience: 3 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Power BI, Statistics.
+Skills: Power BI, Statistics, R, BigQuery
+Experience: 4 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Statistics, Excel, Tableau, Power BI
+Preferred Skills: Pandas, BigQuery
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in TensorFlow, Scikit-learn, Deep Learning.
+Skills: TensorFlow, Scikit-learn, Deep Learning, Python
+Experience: 2 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: Data Analyst
+Mandatory Skills: Power BI, Statistics, Excel, Python
+Preferred Skills: R, NumPy
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Seasoned Backend Developer delivering production systems using Python, Node.js, SQL. Proficient in Python, Node.js, SQL, Java, Redis, Git. Experience: 7 years of professional experience. Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Python, Node.js, SQL, Java
+Preferred Skills: CI/CD, Redis
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Python, Deep Learning, Scikit-learn.
+Skills: Python, Deep Learning, Scikit-learn, Machine Learning, Docker, MLflow
+Work History: Software Engineer (2022 - 2026)
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Deep Learning, Scikit-learn, Machine Learning
+Preferred Skills: MLflow, FastAPI
+Minimum Experience: 4 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Data Analyst exploring new opportunities, background in Statistics, Tableau, Power BI.
+Skills: Statistics, Tableau, Power BI, Data Visualization
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, SQL, Node.js, REST APIs
+Preferred Skills: Docker, Redis
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Frontend Developer delivering production systems using HTML, Tailwind CSS, CSS.
+Skills: HTML, Tailwind CSS, CSS, TypeScript, Webpack, Jest
+Work History: Software Engineer (2021 - 2026)
+Education: B.Tech in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: HTML, Tailwind CSS, CSS, TypeScript
+Preferred Skills: REST APIs, Git
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Python, Scikit-learn, Deep Learning.
+Skills: Python, Scikit-learn, Deep Learning, PyTorch, FastAPI, AWS
+Work History: Software Engineer (2022 - 2026)
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Scikit-learn, Deep Learning, PyTorch
+Preferred Skills: FastAPI, SQL
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Seasoned Backend Developer delivering production systems using SQL, PostgreSQL, Java. Proficient in SQL, PostgreSQL, Java, Microservices, Redis, AWS. Work History: Software Engineer (2023 - 2026) Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: SQL, PostgreSQL, Java, Microservices
+Preferred Skills: Redis, CI/CD
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Statistics, Tableau, Power BI.
+Skills: Statistics, Tableau, Power BI, SQL, ETL, NumPy
+Experience: 5 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Statistics, Tableau, Power BI, SQL
+Preferred Skills: R, A/B Testing
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Seasoned Data Analyst delivering production systems using Python, SQL, Data Visualization. Proficient in Python, SQL, Data Visualization, Statistics, ETL, NumPy. Experience: 5 years of professional experience. Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Python, SQL, Data Visualization, Statistics
+Preferred Skills: ETL, R
+Minimum Experience: 5 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Python, Deep Learning.
+Skills: Python, Deep Learning, Docker, AWS
+Experience: 3 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, Deep Learning, NLP, Python
+Preferred Skills: AWS, Docker
+Minimum Experience: 4 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Developer transitioning into AI/ML Engineer with hands-on work in Python, PyTorch. Proficient in Python, PyTorch, Docker, MLflow. Experience: 1 years of professional experience. Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Scikit-learn, PyTorch, Python
+Preferred Skills: SQL, AWS
+Minimum Experience: 1 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in TensorFlow, Machine Learning, NLP.
+Skills: TensorFlow, Machine Learning, NLP, DL
+Experience: 2 years of professional experience.
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: Microservices, Node.js, REST APIs, Java
+Preferred Skills: Docker, Kubernetes
+Minimum Experience: 2 years
+Required Qualification: BCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Backend Developer delivering production systems using PostgreSQL, REST APIs, Node.js.
+Skills: PostgreSQL, REST APIs, Node.js, SQL, CI/CD, Kubernetes
+Experience: 3 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, REST APIs, Node.js, SQL
+Preferred Skills: Docker, Redis
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using Redux, CSS, JavaScript.
+Skills: Redux, CSS, JS, React, Jest, REST APIs
+Experience: 5 years of professional experience.
+Education: B.Sc. in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: Redux, CSS, JavaScript, React
+Preferred Skills: Figma, REST APIs
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Node.js, Python.
+Skills: Node.js, Python, Docker, AWS
+Experience: 0 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, Python, Java, Node.js
+Preferred Skills: CI/CD, Kubernetes
+Minimum Experience: 1 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Linux, Docker, CI/CD.
+Skills: Linux, Docker, CI/CD, Jenkins, Python, Bash
+Work History: Software Engineer (2023 - 2026)
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Docker, CI/CD, Jenkins
+Preferred Skills: Ansible, Grafana
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using CI/CD, Kubernetes, Docker.
+Skills: CI/CD, Kubernetes, Docker, Linux, Prometheus, Python
+Work History: Software Engineer (2021 - 2026)
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, Kubernetes, Docker, Linux
+Preferred Skills: Bash, Python
+Minimum Experience: 2 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Terraform, Docker, Linux.
+Skills: Terraform, Docker, Linux, Kubernetes, Ansible, Python
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Docker, Linux, Kubernetes
+Preferred Skills: Ansible, Prometheus
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Frontend Developer delivering production systems using Redux, JavaScript, Tailwind CSS.
+Skills: Redux, JavaScript, Tailwind CSS, React, Figma, REST APIs
+Experience: 6 years of professional experience.
+Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: Redux, JavaScript, Tailwind CSS, React
+Preferred Skills: REST APIs, Webpack
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Linux, CI/CD.
+Skills: Linux, CI/CD, Git, Python
+Work History: Software Engineer (2022 - 2026)
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: AWS, CI/CD, Kubernetes, Linux
+Preferred Skills: Git, Bash
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Data Analyst exploring new opportunities, background in Power BI, Statistics, SQL. Proficient in Power BI, Statistics, SQL, Excel. Experience: 0 years of professional experience. Education: MBA in Business Analytics","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, Linux, Kubernetes, Terraform
+Preferred Skills: Ansible, Python
+Minimum Experience: 2 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Data Analyst delivering production systems using Python, Tableau, Excel.
+Skills: Python, Tableau, Excel, SQL, R, NumPy
+Work History: Software Engineer (2022 - 2026)
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Python, Tableau, Excel, SQL
+Preferred Skills: R, BigQuery
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using AWS, Kubernetes, Terraform.
+Skills: AWS, Kubernetes, Terraform, Jenkins, Python, Bash
+Work History: Software Engineer (2022 - 2026)
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: AWS, Kubernetes, Terraform, Jenkins
+Preferred Skills: Prometheus, Bash
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Linux, CI/CD.
+Skills: Linux, CI/CD, Ansible, Grafana
+Experience: 5 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Kubernetes, CI/CD, Linux
+Preferred Skills: Grafana, Bash
+Minimum Experience: 5 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Data Analyst exploring new opportunities, background in Python, Tableau, Excel.
+Skills: Python, Tableau, Excel, SQL
+Experience: 1 years of professional experience.
+Education: B.Com","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Scikit-learn, Python, PyTorch
+Preferred Skills: AWS, Docker
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in PyTorch, TensorFlow.
+Skills: PyTorch, TensorFlow, SQL, Git
+Work History: Software Engineer (2022 - 2026)
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, TensorFlow, Machine Learning, PyTorch
+Preferred Skills: FastAPI, AWS
+Minimum Experience: 5 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Machine Learning, NLP, Scikit-learn.
+Skills: Machine Learning, NLP, sklearn, PyTorch, AWS, SQL
+Work History: Software Engineer (2018 - 2026)
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, NLP, Scikit-learn, PyTorch
+Preferred Skills: AWS, Docker
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Backend Developer exploring new opportunities, background in SQL, PostgreSQL, Node.js. Proficient in SQL, PostgreSQL, Node.js, Python. Experience: 1 years of professional experience. Education: BCA","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, Deep Learning, PyTorch, NLP
+Preferred Skills: AWS, MLflow
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Jenkins, Kubernetes, AWS.
+Skills: Jenkins, Kubernetes, AWS, Linux, Git, Grafana
+Experience: 4 years of professional experience.
+Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Jenkins, Kubernetes, AWS, Linux
+Preferred Skills: Grafana, Git
+Minimum Experience: 3 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Terraform, CI/CD, Docker.
+Skills: Terraform, CI/CD, Docker, AWS, Python, Ansible
+Work History: Software Engineer (2023 - 2026)
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, CI/CD, Docker, AWS
+Preferred Skills: Bash, Git
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Python, TensorFlow.
+Skills: Python, TensorFlow, AWS, Docker
+Work History: Software Engineer (2022 - 2026)
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, Scikit-learn, TensorFlow, Python
+Preferred Skills: Git, MLflow
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Node.js, SQL, Microservices.
+Skills: Node.js, SQL, Microservices, Java, CI/CD, Docker
+Experience: 5 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: Node.js, SQL, Microservices, Java
+Preferred Skills: Kubernetes, AWS
+Minimum Experience: 2 years
+Required Qualification: MCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in Terraform, Kubernetes, AWS.
+Skills: Terraform, Kubernetes, AWS, Linux
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, REST APIs, Node.js, SQL
+Preferred Skills: Git, CI/CD
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Developer transitioning into Backend Developer with hands-on work in Microservices, Node.js. Proficient in Microservices, Node.js, Git, CI/CD. Experience: 3 years of professional experience. Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Microservices, PostgreSQL, Python, Node.js
+Preferred Skills: Docker, Kubernetes
+Minimum Experience: 3 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Java, Python.
+Skills: Java, Python, Docker, Git
+Work History: Software Engineer (2024 - 2026)
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Python, Java, SQL, Node.js
+Preferred Skills: Docker, Kubernetes
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in Kubernetes, Jenkins, CI/CD.
+Skills: Kubernetes, Jenkins, CI/CD, Docker, JavaScript, Redux
+Experience: 1 years of professional experience.
+Education: B.E. in Electronics","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, Redux, TypeScript, HTML
+Preferred Skills: Jest, Figma
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Frontend Developer exploring new opportunities, background in Redux, TypeScript, HTML. Proficient in Redux, TypeScript, HTML, JS. Experience: 0 years of professional experience. Education: High School Diploma","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Docker, Jenkins, AWS
+Preferred Skills: Ansible, Git
+Minimum Experience: 2 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in Node.js, REST APIs.
+Skills: Node.js, REST APIs, Docker, Redis
+Experience: 5 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Python, Java, Node.js, REST APIs
+Preferred Skills: Redis, Docker
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in JavaScript, TypeScript.
+Skills: JavaScript, TS, REST APIs, Next.js
+Experience: 4 years of professional experience.","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, JavaScript, HTML, Tailwind CSS
+Preferred Skills: Git, Next.js
+Minimum Experience: 4 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in SQL, Node.js.
+Skills: SQL, Node.js, AWS, Kubernetes
+Experience: 0 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: SQL, Python, REST APIs, Node.js
+Preferred Skills: CI/CD, Docker
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in TypeScript, HTML.
+Skills: TypeScript, HTML, Next.js, Git
+Work History: Software Engineer (2022 - 2026)
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, HTML, Redux, TypeScript
+Preferred Skills: Next.js, REST APIs
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Developer transitioning into AI/ML Engineer with hands-on work in NLP, TensorFlow. Proficient in NLP, TensorFlow, Docker, MLflow. Experience: 3 years of professional experience.","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, NLP, Machine Learning, Python
+Preferred Skills: Git, AWS
+Minimum Experience: 4 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in PyTorch, Python.
+Skills: PyTorch, Python, FastAPI, Docker
+Experience: 3 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, PyTorch, Python, Deep Learning
+Preferred Skills: SQL, AWS
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Data Analyst exploring new opportunities, background in SQL, Statistics, Power BI.
+Skills: SQL, Statistics, Power BI, Data Visualization, Microservices, Java
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: Python, Java, PostgreSQL, Microservices
+Preferred Skills: CI/CD, AWS
+Minimum Experience: 4 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in Power BI, Statistics, Python.
+Skills: Power BI, Statistics, Python, Tableau
+Work History: Software Engineer (2025 - 2026)
+Education: B.Com","Job Title: Frontend Developer
+Mandatory Skills: Redux, Tailwind CSS, JavaScript, TypeScript
+Preferred Skills: REST APIs, Jest
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in Python, Power BI, Data Visualization.
+Skills: Python, Power BI, Data Visualization, Excel
+Experience: 1 years of professional experience.
+Education: High School Diploma","Job Title: AI/ML Engineer
+Mandatory Skills: TensorFlow, PyTorch, Deep Learning, Python
+Preferred Skills: AWS, Git
+Minimum Experience: 5 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Data Analyst exploring new opportunities, background in Statistics, Tableau, Python. Proficient in Statistics, Tableau, Python, Power BI. Experience: 0 years of professional experience. Education: B.Com","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, TensorFlow, PyTorch, Deep Learning
+Preferred Skills: SQL, FastAPI
+Minimum Experience: 4 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Deep Learning, PyTorch, Python.
+Skills: Deep Learning, PyTorch, Python, Scikit-learn, SQL, MLflow
+Experience: 5 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, PyTorch, Python, Scikit-learn
+Preferred Skills: FastAPI, SQL
+Minimum Experience: 5 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Deep Learning, TensorFlow, Machine Learning.
+Skills: Deep Learning, TensorFlow, Machine Learning, PyTorch
+Experience: 0 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: Backend Developer
+Mandatory Skills: Python, Microservices, Node.js, Java
+Preferred Skills: AWS, Git
+Minimum Experience: 2 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in PostgreSQL, Node.js.
+Skills: PostgreSQL, Node.js, Git, Docker
+Experience: 2 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: SQL, Node.js, Java, PostgreSQL
+Preferred Skills: Docker, Redis
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Frontend Developer exploring new opportunities, background in JavaScript, HTML, Tailwind CSS.
+Skills: JavaScript, HTML, Tailwind CSS, React
+Experience: 2 years of professional experience.
+Education: B.Tech in Information Technology","Job Title: Data Analyst
+Mandatory Skills: Power BI, Statistics, Tableau, Python
+Preferred Skills: NumPy, Pandas
+Minimum Experience: 3 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in Excel, Tableau, Python.
+Skills: Excel, Tableau, Python, Power BI, AWS, Docker
+Work History: Software Engineer (2024 - 2026)
+Education: High School Diploma","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Kubernetes, AWS, Docker
+Preferred Skills: Bash, Grafana
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Kubernetes, Linux, AWS.
+Skills: K8s, Linux, AWS, Docker, Git, Bash
+Experience: 4 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Linux, AWS, Docker
+Preferred Skills: Python, Ansible
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Backend Developer exploring new opportunities, background in Microservices, Node.js, SQL.
+Skills: Microservices, Node.js, SQL, REST APIs
+Experience: 2 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Deep Learning, Machine Learning, TensorFlow
+Preferred Skills: Git, FastAPI
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: DevOps Engineer exploring new opportunities, background in Jenkins, AWS, Linux.
+Skills: Jenkins, AWS, Linux, Docker
+Experience: 2 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Python, NLP, PyTorch, Deep Learning
+Preferred Skills: AWS, FastAPI
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Python, Statistics.
+Skills: Python, Statistics, Pandas, BigQuery
+Experience: 3 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Statistics, Excel, Python
+Preferred Skills: A/B Testing, BigQuery
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Terraform, AWS, Linux.
+Skills: Terraform, AWS, Linux, CI/CD, Ansible, Prometheus
+Experience: 1 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, AWS, Linux, CI/CD
+Preferred Skills: Prometheus, Grafana
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Machine Learning, Python, PyTorch.
+Skills: Machine Learning, Python, PyTorch, Scikit-learn
+Work History: Software Engineer (2024 - 2026)
+Education: B.Tech in Computer Science","Job Title: Frontend Developer
+Mandatory Skills: React, CSS, JavaScript, HTML
+Preferred Skills: Webpack, Next.js
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Seasoned DevOps Engineer delivering production systems using Kubernetes, Terraform, CI/CD. Proficient in Kubernetes, Terraform, CI/CD, Jenkins, Git, Prometheus. Experience: 4 years of professional experience. Education: B.E. in Electronics","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Terraform, CI/CD, Jenkins
+Preferred Skills: Git, Ansible
+Minimum Experience: 2 years
+Required Qualification: B.E. in Electronics or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Microservices, SQL, REST APIs.
+Skills: Microservices, SQL, REST APIs, Java, CI/CD, Redis
+Work History: Software Engineer (2018 - 2026)
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: Microservices, SQL, REST APIs, Java
+Preferred Skills: Git, Kubernetes
+Minimum Experience: 5 years
+Required Qualification: MCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Seasoned Backend Developer delivering production systems using Microservices, Node.js, SQL. Proficient in Microservices, Node.js, SQL, REST APIs, Redis, Docker. Work History: Software Engineer (2021 - 2026) Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: Microservices, Node.js, SQL, REST APIs
+Preferred Skills: Kubernetes, Git
+Minimum Experience: 2 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Microservices, Python, SQL.
+Skills: Microservices, Python, SQL, Node.js, CI/CD, Kubernetes
+Experience: 5 years of professional experience.
+Education: B.E. in Software Engineering","Job Title: Backend Developer
+Mandatory Skills: Microservices, Python, SQL, Node.js
+Preferred Skills: AWS, Kubernetes
+Minimum Experience: 2 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using CI/CD, AWS, Kubernetes.
+Skills: CI/CD, AWS, Kubernetes, Linux, Grafana, Python
+Experience: 6 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, AWS, Kubernetes, Linux
+Preferred Skills: Bash, Git
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Python, Deep Learning, Machine Learning.
+Skills: Python, Deep Learning, Machine Learning, Scikit-learn, FastAPI, SQL
+Experience: 6 years of professional experience.
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Deep Learning, Machine Learning, Scikit-learn
+Preferred Skills: Docker, Git
+Minimum Experience: 5 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Frontend Developer exploring new opportunities, background in CSS, Tailwind CSS, TypeScript.
+Skills: CSS, Tailwind CSS, TS, React
+Experience: 2 years of professional experience.
+Education: B.Sc. in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Linux, Docker, Jenkins
+Preferred Skills: Git, Prometheus
+Minimum Experience: 4 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in TypeScript, Tailwind CSS.
+Skills: TypeScript, Tailwind CSS, Figma, Next.js
+Experience: 3 years of professional experience.
+Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: CSS, Tailwind CSS, JavaScript, TypeScript
+Preferred Skills: REST APIs, Figma
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in Computer Science or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Frontend Developer exploring new opportunities, background in React, TypeScript, Tailwind CSS.
+Skills: React, TypeScript, Tailwind CSS, JavaScript
+Experience: 2 years of professional experience.
+Education: B.E. in Computer Engineering","Job Title: Backend Developer
+Mandatory Skills: REST APIs, SQL, Java, Python
+Preferred Skills: Docker, Redis
+Minimum Experience: 1 years
+Required Qualification: MCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Backend Developer exploring new opportunities, background in Node.js, Java, Microservices.
+Skills: Node.js, Java, Microservices, PostgreSQL
+Work History: Software Engineer (2025 - 2026)
+Education: High School Diploma","Job Title: Data Analyst
+Mandatory Skills: SQL, Python, Statistics, Excel
+Preferred Skills: ETL, NumPy
+Minimum Experience: 2 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Unsuitable,Unsuitable,Unsuitable
+"Seasoned DevOps Engineer delivering production systems using Terraform, Kubernetes, AWS. Proficient in Terraform, Kubernetes, AWS, Docker, Bash, Git. Experience: 3 years of professional experience. Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Kubernetes, AWS, Docker
+Preferred Skills: Grafana, Ansible
+Minimum Experience: 1 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Python, TensorFlow, Scikit-learn.
+Skills: Python, TensorFlow, Scikit-learn, Machine Learning
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: Frontend Developer
+Mandatory Skills: HTML, CSS, TypeScript, Redux
+Preferred Skills: REST APIs, Figma
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in CI/CD, AWS.
+Skills: CI/CD, AWS, Prometheus, Python
+Experience: 3 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: DevOps Engineer
+Mandatory Skills: Linux, CI/CD, Docker, AWS
+Preferred Skills: Grafana, Ansible
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Backend Developer with hands-on work in PostgreSQL, Node.js.
+Skills: PostgreSQL, Node.js, CI/CD, Redis
+Experience: 3 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, Python, Node.js, Java
+Preferred Skills: Git, Redis
+Minimum Experience: 3 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Tableau, Statistics.
+Skills: Tableau, Statistics, ETL, NumPy
+Work History: Software Engineer (2023 - 2026)
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Tableau, Statistics, Data Visualization, SQL
+Preferred Skills: BigQuery, Pandas
+Minimum Experience: 4 years
+Required Qualification: MBA in Business Analytics or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in Terraform, Docker.
+Skills: Terraform, Docker, Python, Grafana
+Experience: 1 years of professional experience.","Job Title: DevOps Engineer
+Mandatory Skills: Terraform, Linux, AWS, Docker
+Preferred Skills: Python, Grafana
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Machine Learning, Scikit-learn, Deep Learning.
+Skills: Machine Learning, sklearn, Deep Learning, PyTorch, Git, FastAPI
+Work History: Software Engineer (2023 - 2026)
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, Scikit-learn, Deep Learning, PyTorch
+Preferred Skills: Git, Docker
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Power BI, Data Visualization, Statistics.
+Skills: Power BI, Data Visualization, Statistics, Excel, R, BigQuery
+Experience: 6 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: Power BI, Data Visualization, Statistics, Excel
+Preferred Skills: R, Pandas
+Minimum Experience: 4 years
+Required Qualification: B.Sc. in Statistics or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: DevOps Engineer exploring new opportunities, background in Jenkins, Kubernetes, Docker.
+Skills: Jenkins, K8s, Docker, Linux, REST APIs, SQL
+Experience: 0 years of professional experience.
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: REST APIs, Microservices, Node.js, SQL
+Preferred Skills: Docker, Redis
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Python, Scikit-learn, PyTorch.
+Skills: Python, Scikit-learn, PyTorch, NLP, Kubernetes, Terraform
+Work History: Software Engineer (2025 - 2026)
+Education: High School Diploma","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, AWS, Terraform, CI/CD
+Preferred Skills: Grafana, Bash
+Minimum Experience: 2 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Seasoned Frontend Developer delivering production systems using TypeScript, Redux, Tailwind CSS.
+Skills: TypeScript, Redux, Tailwind CSS, HTML, Next.js, Webpack
+Work History: Software Engineer (2020 - 2026)
+Education: BCA","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, Redux, Tailwind CSS, HTML
+Preferred Skills: Git, REST APIs
+Minimum Experience: 4 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using Kubernetes, Jenkins, AWS.
+Skills: Kubernetes, Jenkins, AWS, CI/CD, Ansible, Python
+Work History: Software Engineer (2023 - 2026)
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Jenkins, AWS, CI/CD
+Preferred Skills: Bash, Ansible
+Minimum Experience: 3 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned AI/ML Engineer delivering production systems using Deep Learning, PyTorch, NLP.
+Skills: Deep Learning, PyTorch, NLP, TensorFlow, Git, SQL
+Experience: 4 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, PyTorch, NLP, TensorFlow
+Preferred Skills: Docker, AWS
+Minimum Experience: 4 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Seasoned Backend Developer delivering production systems using PostgreSQL, Java, REST APIs. Proficient in PostgreSQL, Java, REST APIs, Node.js, Kubernetes, Docker. Experience: 5 years of professional experience. Education: MCA","Job Title: Backend Developer
+Mandatory Skills: PostgreSQL, Java, REST APIs, Node.js
+Preferred Skills: CI/CD, Git
+Minimum Experience: 3 years
+Required Qualification: MCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Data Analyst exploring new opportunities, background in Excel, Python, Power BI.
+Skills: Excel, Python, Power BI, Statistics
+Experience: 0 years of professional experience.
+Education: B.Com","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, TensorFlow, PyTorch, Deep Learning
+Preferred Skills: Docker, MLflow
+Minimum Experience: 4 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in Power BI, Tableau, Statistics.
+Skills: Power BI, Tableau, Statistics, SQL
+Experience: 2 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, Redux, React, JavaScript
+Preferred Skills: REST APIs, Git
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Deep Learning, TensorFlow.
+Skills: Deep Learning, TensorFlow, Docker, FastAPI
+Experience: 1 years of professional experience.
+Education: B.Tech in Computer Science","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, Python, Deep Learning, TensorFlow
+Preferred Skills: MLflow, Docker
+Minimum Experience: 1 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Deep Learning, Scikit-learn.
+Skills: Deep Learning, Scikit-learn, Git, SQL
+Experience: 3 years of professional experience.
+Education: M.Sc. in Data Science","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, PyTorch, Python, Deep Learning
+Preferred Skills: MLflow, Git
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in TensorFlow, Deep Learning, Machine Learning.
+Skills: TensorFlow, Deep Learning, Machine Learning, NLP
+Experience: 0 years of professional experience.
+Education: B.E. in Information Technology","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, React, JavaScript, HTML
+Preferred Skills: Figma, Next.js
+Minimum Experience: 1 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Frontend Developer exploring new opportunities, background in TypeScript, HTML, JavaScript.
+Skills: TS, HTML, JavaScript, Redux
+Experience: 1 years of professional experience.
+Education: BCA","Job Title: AI/ML Engineer
+Mandatory Skills: Deep Learning, PyTorch, Python, Scikit-learn
+Preferred Skills: SQL, Docker
+Minimum Experience: 2 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Backend Developer exploring new opportunities, background in Python, Microservices, REST APIs.
+Skills: Python, Microservices, REST APIs, Java
+Experience: 2 years of professional experience.
+Education: MCA","Job Title: Frontend Developer
+Mandatory Skills: JavaScript, Tailwind CSS, TypeScript, HTML
+Preferred Skills: Figma, Webpack
+Minimum Experience: 1 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: DevOps Engineer exploring new opportunities, background in CI/CD, Docker, Terraform.
+Skills: CI/CD, Docker, Terraform, AWS
+Experience: 1 years of professional experience.
+Education: B.Sc. in IT","Job Title: Frontend Developer
+Mandatory Skills: CSS, JavaScript, TypeScript, React
+Preferred Skills: Jest, Webpack
+Minimum Experience: 1 years
+Required Qualification: BCA or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Data Analyst exploring new opportunities, background in SQL, Python, Excel.
+Skills: SQL, Python, Excel, Tableau, Redux, JavaScript
+Experience: 1 years of professional experience.
+Education: B.Com","Job Title: Frontend Developer
+Mandatory Skills: Redux, JavaScript, React, Tailwind CSS
+Preferred Skills: Webpack, REST APIs
+Minimum Experience: 5 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Machine Learning, NLP.
+Skills: ML, NLP, AWS, FastAPI
+Work History: Software Engineer (2021 - 2026)
+Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: Machine Learning, Scikit-learn, NLP, Deep Learning
+Preferred Skills: FastAPI, MLflow
+Minimum Experience: 5 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Java, Microservices, PostgreSQL.
+Skills: Java, Microservices, PostgreSQL, SQL, Kubernetes, AWS
+Experience: 5 years of professional experience.
+Education: BCA","Job Title: Backend Developer
+Mandatory Skills: Java, Microservices, PostgreSQL, SQL
+Preferred Skills: Docker, Git
+Minimum Experience: 3 years
+Required Qualification: BCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Backend Developer exploring new opportunities, background in REST APIs, PostgreSQL, Java.
+Skills: REST APIs, PostgreSQL, Java, Node.js
+Experience: 2 years of professional experience.
+Education: BCA","Job Title: AI/ML Engineer
+Mandatory Skills: Scikit-learn, Python, Machine Learning, NLP
+Preferred Skills: Docker, MLflow
+Minimum Experience: 1 years
+Required Qualification: M.Tech in AI or equivalent.",AI/ML Engineer,Unsuitable,Unsuitable,Unsuitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in Power BI, Python.
+Skills: Power BI, Python, BigQuery, R
+Experience: 1 years of professional experience.
+Education: MBA in Business Analytics","Job Title: Data Analyst
+Mandatory Skills: SQL, Power BI, Tableau, Python
+Preferred Skills: Pandas, NumPy
+Minimum Experience: 1 years
+Required Qualification: B.Com or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned Data Analyst delivering production systems using Data Visualization, Statistics, Power BI.
+Skills: Data Visualization, Statistics, Power BI, Tableau, Pandas, NumPy
+Work History: Software Engineer (2018 - 2026)
+Education: B.Tech in Computer Science","Job Title: Data Analyst
+Mandatory Skills: Data Visualization, Statistics, Power BI, Tableau
+Preferred Skills: R, NumPy
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into Frontend Developer with hands-on work in Redux, React.
+Skills: Redux, React, Webpack, Next.js
+Experience: 5 years of professional experience.","Job Title: Frontend Developer
+Mandatory Skills: TypeScript, React, CSS, Redux
+Preferred Skills: Webpack, Figma
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Information Technology or equivalent.",Frontend Developer,Partially Suitable,Partially Suitable,Partially Suitable
+"Seasoned AI/ML Engineer delivering production systems using PyTorch, TensorFlow, Python. Proficient in PyTorch, TensorFlow, Python, Deep Learning, Docker, MLflow. Experience: 5 years of professional experience. Education: B.E. in Information Technology","Job Title: AI/ML Engineer
+Mandatory Skills: PyTorch, TensorFlow, Python, Deep Learning
+Preferred Skills: MLflow, Git
+Minimum Experience: 3 years
+Required Qualification: B.E. in Information Technology or equivalent.",AI/ML Engineer,Suitable,Suitable,Suitable
+"Summary: Seasoned Backend Developer delivering production systems using Node.js, Java, REST APIs.
+Skills: Node.js, Java, REST APIs, Python, Git, K8s
+Experience: 7 years of professional experience.
+Education: MCA","Job Title: Backend Developer
+Mandatory Skills: Node.js, Java, REST APIs, Python
+Preferred Skills: Docker, Redis
+Minimum Experience: 4 years
+Required Qualification: MCA or equivalent.",Backend Developer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Scikit-learn, Deep Learning.
+Skills: sklearn, Deep Learning, Git, Docker
+Work History: Software Engineer (2024 - 2026)","Job Title: AI/ML Engineer
+Mandatory Skills: NLP, Deep Learning, TensorFlow, Scikit-learn
+Preferred Skills: AWS, SQL
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Frontend Developer exploring new opportunities, background in TypeScript, Tailwind CSS, Redux.
+Skills: TypeScript, Tailwind CSS, Redux, JavaScript
+Experience: 2 years of professional experience.
+Education: High School Diploma","Job Title: Backend Developer
+Mandatory Skills: Microservices, PostgreSQL, Python, REST APIs
+Preferred Skills: AWS, CI/CD
+Minimum Experience: 3 years
+Required Qualification: B.E. in Software Engineering or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable
+"Developer transitioning into DevOps Engineer with hands-on work in Terraform, Kubernetes. Proficient in Terraform, Kubernetes, Python, Git. Work History: Software Engineer (2021 - 2026) Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Linux, Terraform, CI/CD, Kubernetes
+Preferred Skills: Ansible, Prometheus
+Minimum Experience: 5 years
+Required Qualification: B.Tech in Computer Science or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into AI/ML Engineer with hands-on work in Python, TensorFlow.
+Skills: Python, TensorFlow, Docker, SQL
+Work History: Software Engineer (2024 - 2026)
+Education: M.Tech in AI","Job Title: AI/ML Engineer
+Mandatory Skills: Python, Deep Learning, TensorFlow, Scikit-learn
+Preferred Skills: Docker, AWS
+Minimum Experience: 3 years
+Required Qualification: M.Sc. in Data Science or equivalent.",AI/ML Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Developer transitioning into Data Analyst with hands-on work in SQL, Statistics.
+Skills: SQL, Statistics, R, BigQuery
+Experience: 1 years of professional experience.
+Education: B.Sc. in Statistics","Job Title: Data Analyst
+Mandatory Skills: SQL, Tableau, Statistics, Data Visualization
+Preferred Skills: NumPy, R
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Data Analyst,Partially Suitable,Partially Suitable,Partially Suitable
+"Seasoned Frontend Developer delivering production systems using HTML, JavaScript, TypeScript. Proficient in HTML, JavaScript, TypeScript, CSS, Jest, Next.js. Work History: Software Engineer (2021 - 2026) Education: B.E. in Computer Engineering","Job Title: Frontend Developer
+Mandatory Skills: HTML, JavaScript, TypeScript, CSS
+Preferred Skills: REST APIs, Figma
+Minimum Experience: 5 years
+Required Qualification: B.E. in Computer Engineering or equivalent.",Frontend Developer,Suitable,Suitable,Suitable
+"Seasoned DevOps Engineer delivering production systems using Kubernetes, Terraform, CI/CD. Proficient in Kubernetes, Terraform, CI/CD, Jenkins, Prometheus, Python. Experience: 3 years of professional experience. Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Kubernetes, Terraform, CI/CD, Jenkins
+Preferred Skills: Ansible, Grafana
+Minimum Experience: 1 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: Developer transitioning into DevOps Engineer with hands-on work in CI/CD, Docker.
+Skills: CI/CD, Docker, Python, Bash
+Experience: 4 years of professional experience.
+Education: B.Sc. in IT","Job Title: DevOps Engineer
+Mandatory Skills: Docker, Terraform, Linux, CI/CD
+Preferred Skills: Grafana, Ansible
+Minimum Experience: 5 years
+Required Qualification: B.Sc. in IT or equivalent.",DevOps Engineer,Partially Suitable,Partially Suitable,Partially Suitable
+"Summary: Seasoned DevOps Engineer delivering production systems using CI/CD, Docker, Kubernetes.
+Skills: CI/CD, Docker, K8s, Terraform, Prometheus, Bash
+Experience: 5 years of professional experience.
+Education: MCA","Job Title: DevOps Engineer
+Mandatory Skills: CI/CD, Docker, Kubernetes, Terraform
+Preferred Skills: Python, Ansible
+Minimum Experience: 2 years
+Required Qualification: MCA or equivalent.",DevOps Engineer,Suitable,Suitable,Suitable
+"Summary: AI/ML Engineer exploring new opportunities, background in Machine Learning, PyTorch, NLP.
+Skills: Machine Learning, PyTorch, NLP, Deep Learning
+Experience: 0 years of professional experience.
+Education: B.E. in Information Technology","Job Title: Backend Developer
+Mandatory Skills: Node.js, PostgreSQL, REST APIs, Java
+Preferred Skills: Kubernetes, Git
+Minimum Experience: 2 years
+Required Qualification: B.Tech in Computer Science or equivalent.",Backend Developer,Unsuitable,Unsuitable,Unsuitable

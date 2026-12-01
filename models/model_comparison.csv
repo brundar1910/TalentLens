@@ -1,0 +1,5 @@
+Model,CV_Macro_F1,Test_Accuracy,Test_Macro_F1,Test_ROC_AUC
+GradientBoosting,0.9942,1.0,1.0,1.0
+Baseline_LogisticRegression,0.9974,0.9975,0.9974,1.0
+RandomForest,0.993,0.995,0.995,1.0
+Tuned_XGBoost,0.9916,0.995,0.995,1.0

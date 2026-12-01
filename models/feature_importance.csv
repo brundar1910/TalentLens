@@ -1,0 +1,13 @@
+Feature,Importance
+mand_skill_ratio,0.4428586
+lsa_sim,0.37917563
+extra_skills_count,0.089506544
+tfidf_sim,0.04715363
+exp_gap,0.025483493
+overall_skill_ratio,0.00523393
+exp_ratio,0.003920098
+len_ratio,0.0030887295
+exp_missing,0.0026849762
+edu_diff,0.000894326
+edu_missing,0.0
+edu_mismatch,0.0
